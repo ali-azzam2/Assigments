@@ -1,0 +1,14 @@
+E:\Route\Assignments\C#\2\ConsoleApp1\bin\Debug\net8.0\Assigment2.exe
+E:\Route\Assignments\C#\2\ConsoleApp1\bin\Debug\net8.0\Assigment2.deps.json
+E:\Route\Assignments\C#\2\ConsoleApp1\bin\Debug\net8.0\Assigment2.runtimeconfig.json
+E:\Route\Assignments\C#\2\ConsoleApp1\bin\Debug\net8.0\Assigment2.dll
+E:\Route\Assignments\C#\2\ConsoleApp1\bin\Debug\net8.0\Assigment2.pdb
+E:\Route\Assignments\C#\2\ConsoleApp1\obj\Debug\net8.0\Assigment2.GeneratedMSBuildEditorConfig.editorconfig
+E:\Route\Assignments\C#\2\ConsoleApp1\obj\Debug\net8.0\Assigment2.AssemblyInfoInputs.cache
+E:\Route\Assignments\C#\2\ConsoleApp1\obj\Debug\net8.0\Assigment2.AssemblyInfo.cs
+E:\Route\Assignments\C#\2\ConsoleApp1\obj\Debug\net8.0\Assigment2.csproj.CoreCompileInputs.cache
+E:\Route\Assignments\C#\2\ConsoleApp1\obj\Debug\net8.0\Assigment2.dll
+E:\Route\Assignments\C#\2\ConsoleApp1\obj\Debug\net8.0\refint\Assigment2.dll
+E:\Route\Assignments\C#\2\ConsoleApp1\obj\Debug\net8.0\Assigment2.pdb
+E:\Route\Assignments\C#\2\ConsoleApp1\obj\Debug\net8.0\Assigment2.genruntimeconfig.cache
+E:\Route\Assignments\C#\2\ConsoleApp1\obj\Debug\net8.0\ref\Assigment2.dll
