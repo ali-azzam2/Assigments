@@ -1,0 +1,14 @@
+E:\Route\Assignments\C#\5\Assigment_5\bin\Debug\net8.0\Assigment_5.exe
+E:\Route\Assignments\C#\5\Assigment_5\bin\Debug\net8.0\Assigment_5.deps.json
+E:\Route\Assignments\C#\5\Assigment_5\bin\Debug\net8.0\Assigment_5.runtimeconfig.json
+E:\Route\Assignments\C#\5\Assigment_5\bin\Debug\net8.0\Assigment_5.dll
+E:\Route\Assignments\C#\5\Assigment_5\bin\Debug\net8.0\Assigment_5.pdb
+E:\Route\Assignments\C#\5\Assigment_5\obj\Debug\net8.0\Assigment_5.GeneratedMSBuildEditorConfig.editorconfig
+E:\Route\Assignments\C#\5\Assigment_5\obj\Debug\net8.0\Assigment_5.AssemblyInfoInputs.cache
+E:\Route\Assignments\C#\5\Assigment_5\obj\Debug\net8.0\Assigment_5.AssemblyInfo.cs
+E:\Route\Assignments\C#\5\Assigment_5\obj\Debug\net8.0\Assigment_5.csproj.CoreCompileInputs.cache
+E:\Route\Assignments\C#\5\Assigment_5\obj\Debug\net8.0\Assigment_5.dll
+E:\Route\Assignments\C#\5\Assigment_5\obj\Debug\net8.0\refint\Assigment_5.dll
+E:\Route\Assignments\C#\5\Assigment_5\obj\Debug\net8.0\Assigment_5.pdb
+E:\Route\Assignments\C#\5\Assigment_5\obj\Debug\net8.0\Assigment_5.genruntimeconfig.cache
+E:\Route\Assignments\C#\5\Assigment_5\obj\Debug\net8.0\ref\Assigment_5.dll
