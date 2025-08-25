@@ -1,0 +1,14 @@
+E:\Route\Assignments\C#\OOP\Quiz\OOPQuiz\bin\Debug\net8.0\OOPQuiz.exe
+E:\Route\Assignments\C#\OOP\Quiz\OOPQuiz\bin\Debug\net8.0\OOPQuiz.deps.json
+E:\Route\Assignments\C#\OOP\Quiz\OOPQuiz\bin\Debug\net8.0\OOPQuiz.runtimeconfig.json
+E:\Route\Assignments\C#\OOP\Quiz\OOPQuiz\bin\Debug\net8.0\OOPQuiz.dll
+E:\Route\Assignments\C#\OOP\Quiz\OOPQuiz\bin\Debug\net8.0\OOPQuiz.pdb
+E:\Route\Assignments\C#\OOP\Quiz\OOPQuiz\obj\Debug\net8.0\OOPQuiz.GeneratedMSBuildEditorConfig.editorconfig
+E:\Route\Assignments\C#\OOP\Quiz\OOPQuiz\obj\Debug\net8.0\OOPQuiz.AssemblyInfoInputs.cache
+E:\Route\Assignments\C#\OOP\Quiz\OOPQuiz\obj\Debug\net8.0\OOPQuiz.AssemblyInfo.cs
+E:\Route\Assignments\C#\OOP\Quiz\OOPQuiz\obj\Debug\net8.0\OOPQuiz.csproj.CoreCompileInputs.cache
+E:\Route\Assignments\C#\OOP\Quiz\OOPQuiz\obj\Debug\net8.0\OOPQuiz.dll
+E:\Route\Assignments\C#\OOP\Quiz\OOPQuiz\obj\Debug\net8.0\refint\OOPQuiz.dll
+E:\Route\Assignments\C#\OOP\Quiz\OOPQuiz\obj\Debug\net8.0\OOPQuiz.pdb
+E:\Route\Assignments\C#\OOP\Quiz\OOPQuiz\obj\Debug\net8.0\OOPQuiz.genruntimeconfig.cache
+E:\Route\Assignments\C#\OOP\Quiz\OOPQuiz\obj\Debug\net8.0\ref\OOPQuiz.dll
