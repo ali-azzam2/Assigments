@@ -1,0 +1,14 @@
+E:\Route\Assignments\C#\Advanced\2\Advanced_2\bin\Debug\net8.0\Advanced_2.exe
+E:\Route\Assignments\C#\Advanced\2\Advanced_2\bin\Debug\net8.0\Advanced_2.deps.json
+E:\Route\Assignments\C#\Advanced\2\Advanced_2\bin\Debug\net8.0\Advanced_2.runtimeconfig.json
+E:\Route\Assignments\C#\Advanced\2\Advanced_2\bin\Debug\net8.0\Advanced_2.dll
+E:\Route\Assignments\C#\Advanced\2\Advanced_2\bin\Debug\net8.0\Advanced_2.pdb
+E:\Route\Assignments\C#\Advanced\2\Advanced_2\obj\Debug\net8.0\Advanced_2.GeneratedMSBuildEditorConfig.editorconfig
+E:\Route\Assignments\C#\Advanced\2\Advanced_2\obj\Debug\net8.0\Advanced_2.AssemblyInfoInputs.cache
+E:\Route\Assignments\C#\Advanced\2\Advanced_2\obj\Debug\net8.0\Advanced_2.AssemblyInfo.cs
+E:\Route\Assignments\C#\Advanced\2\Advanced_2\obj\Debug\net8.0\Advanced_2.csproj.CoreCompileInputs.cache
+E:\Route\Assignments\C#\Advanced\2\Advanced_2\obj\Debug\net8.0\Advanced_2.dll
+E:\Route\Assignments\C#\Advanced\2\Advanced_2\obj\Debug\net8.0\refint\Advanced_2.dll
+E:\Route\Assignments\C#\Advanced\2\Advanced_2\obj\Debug\net8.0\Advanced_2.pdb
+E:\Route\Assignments\C#\Advanced\2\Advanced_2\obj\Debug\net8.0\Advanced_2.genruntimeconfig.cache
+E:\Route\Assignments\C#\Advanced\2\Advanced_2\obj\Debug\net8.0\ref\Advanced_2.dll
