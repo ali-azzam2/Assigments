@@ -1,0 +1,14 @@
+E:\Route\Assignments\LINQ\1\LINQ_1\bin\Debug\net8.0\LINQ_1.exe
+E:\Route\Assignments\LINQ\1\LINQ_1\bin\Debug\net8.0\LINQ_1.deps.json
+E:\Route\Assignments\LINQ\1\LINQ_1\bin\Debug\net8.0\LINQ_1.runtimeconfig.json
+E:\Route\Assignments\LINQ\1\LINQ_1\bin\Debug\net8.0\LINQ_1.dll
+E:\Route\Assignments\LINQ\1\LINQ_1\bin\Debug\net8.0\LINQ_1.pdb
+E:\Route\Assignments\LINQ\1\LINQ_1\obj\Debug\net8.0\LINQ_1.GeneratedMSBuildEditorConfig.editorconfig
+E:\Route\Assignments\LINQ\1\LINQ_1\obj\Debug\net8.0\LINQ_1.AssemblyInfoInputs.cache
+E:\Route\Assignments\LINQ\1\LINQ_1\obj\Debug\net8.0\LINQ_1.AssemblyInfo.cs
+E:\Route\Assignments\LINQ\1\LINQ_1\obj\Debug\net8.0\LINQ_1.csproj.CoreCompileInputs.cache
+E:\Route\Assignments\LINQ\1\LINQ_1\obj\Debug\net8.0\LINQ_1.dll
+E:\Route\Assignments\LINQ\1\LINQ_1\obj\Debug\net8.0\refint\LINQ_1.dll
+E:\Route\Assignments\LINQ\1\LINQ_1\obj\Debug\net8.0\LINQ_1.pdb
+E:\Route\Assignments\LINQ\1\LINQ_1\obj\Debug\net8.0\LINQ_1.genruntimeconfig.cache
+E:\Route\Assignments\LINQ\1\LINQ_1\obj\Debug\net8.0\ref\LINQ_1.dll

@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Route\\Assignments\\LINQ\\1\\LINQ_1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6613ED90-6458-4CAE-821B-3F7D6CC52C68}|LINQ_1.csproj|e:\\route\\assignments\\linq\\1\\linq_1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6613ED90-6458-4CAE-821B-3F7D6CC52C68}|LINQ_1.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6613ED90-6458-4CAE-821B-3F7D6CC52C68}|LINQ_1.csproj|e:\\route\\assignments\\linq\\1\\linq_1\\listgenerators.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6613ED90-6458-4CAE-821B-3F7D6CC52C68}|LINQ_1.csproj|solutionrelative:listgenerators.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ListGenerators.cs",
+              "DocumentMoniker": "E:\\Route\\Assignments\\LINQ\\1\\LINQ_1\\ListGenerators.cs",
+              "RelativeDocumentMoniker": "ListGenerators.cs",
+              "ToolTip": "E:\\Route\\Assignments\\LINQ\\1\\LINQ_1\\ListGenerators.cs",
+              "RelativeToolTip": "ListGenerators.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAA8wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T22:45:27.264Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\Route\\Assignments\\LINQ\\1\\LINQ_1\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "E:\\Route\\Assignments\\LINQ\\1\\LINQ_1\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAzwG8AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T22:24:50.157Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
