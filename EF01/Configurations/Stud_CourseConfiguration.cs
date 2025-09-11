@@ -12,7 +12,7 @@ namespace EF01.Configurations
     {
         public void Configure(EntityTypeBuilder<Stud_Course> builder)
         {
-            builder.HasKey(sc => new {sc.Stud_Id, sc.Course_Id});
+            builder.HasKey(sc => new {sc.StudentId, sc.CourseId});
         }
     }
 }

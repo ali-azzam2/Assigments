@@ -15,7 +15,10 @@ namespace EF01
 
         public int Age { get; set; }
 
-        public int Dept_Id { get; set; } // FK
+        public int DepartmentId { get; set; } // FK
+        public Department Department { get; set; }
+
+        public List<Stud_Course> Courses { get; set; }
 
     }
 }

@@ -22,21 +22,40 @@ namespace EF01
         {
             base.OnModelCreating(modelBuilder);
             modelBuilder.ApplyConfigurationsFromAssembly(Assembly.GetExecutingAssembly());
+
+            modelBuilder.Entity<Course>().
+                HasMany(c => c.Instructors)
+                .WithOne()
+                .HasForeignKey(c => c.Course_Id);
+
+            modelBuilder.Entity<Instructor>().
+                HasMany(c => c.Courses)
+                .WithOne()
+                .HasForeignKey(c => c.Inst_Id);
+
+            //modelBuilder.Entity<Instructor>()
+            //    .HasOne<Department>()
+            //    .WithOne()
+            //    .HasForeignKey<Instructor>(i => i.Dept_Id);
+
+
+
         }
 
         public DbSet<Course> Courses { get; set; }
+
         public DbSet<Course_Inst> Courses_Insts { get; set; }
 
-        public DbSet<Department> Departments { get; set; }  
+        public DbSet<Department> Departments { get; set; }
 
-        public DbSet<Instructor> Instructors { get; set; }  
+        public DbSet<Instructor> Instructors { get; set; }
 
-        public DbSet<Stud_Course> Studs_Courses { get; set;}
+        public DbSet<Stud_Course> Studs_Courses { get; set; }
 
         public DbSet<Student> Students { get; set; }
 
         public DbSet<Topic> Topics { get; set; }
-    
-        
+
+
     }
 }

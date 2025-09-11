@@ -129,3 +129,4 @@ E:\Route\Assignments\EF\1\EF01\EF01\obj\Debug\net8.0\refint\EF01.dll
 E:\Route\Assignments\EF\1\EF01\EF01\obj\Debug\net8.0\EF01.pdb
 E:\Route\Assignments\EF\1\EF01\EF01\obj\Debug\net8.0\EF01.genruntimeconfig.cache
 E:\Route\Assignments\EF\1\EF01\EF01\obj\Debug\net8.0\ref\EF01.dll
+E:\Route\Assignments\EF\1\EF01\EF01\obj\Debug\net8.0\EF01.sourcelink.json

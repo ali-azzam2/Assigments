@@ -8,8 +8,8 @@ namespace EF01
 {
     internal class Stud_Course
     {
-        public int Stud_Id { get; set; }
-        public int Course_Id { get; set; }
+        public int StudentId { get; set; }
+        public int CourseId { get; set; }
         
         public int Grade {  get; set; }
     }

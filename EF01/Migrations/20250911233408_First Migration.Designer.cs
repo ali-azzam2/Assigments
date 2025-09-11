@@ -12,7 +12,7 @@ using Microsoft.EntityFrameworkCore.Storage.ValueConversion;
 namespace EF01.Migrations
 {
     [DbContext(typeof(AppDbContext))]
-    [Migration("20250911175238_First Migration")]
+    [Migration("20250911233408_First Migration")]
     partial class FirstMigration
     {
         /// <inheritdoc />
@@ -49,6 +49,8 @@ namespace EF01.Migrations
 
                     b.HasKey("Id");
 
+                    b.HasIndex("Top_Id");
+
                     b.ToTable("Courses");
                 });
 
@@ -64,6 +66,8 @@ namespace EF01.Migrations
                         .HasColumnType("real");
 
                     b.HasKey("Course_Id", "Inst_Id");
+
+                    b.HasIndex("Inst_Id");
 
                     b.ToTable("Courses_Insts");
                 });
@@ -87,6 +91,8 @@ namespace EF01.Migrations
                         .HasColumnType("nvarchar(max)");
 
                     b.HasKey("Id");
+
+                    b.HasIndex("Ins_Id");
 
                     b.ToTable("Departments");
                 });
@@ -126,16 +132,18 @@ namespace EF01.Migrations
 
             modelBuilder.Entity("EF01.Stud_Course", b =>
                 {
-                    b.Property<int>("Stud_Id")
+                    b.Property<int>("StudentId")
                         .HasColumnType("int");
 
-                    b.Property<int>("Course_Id")
+                    b.Property<int>("CourseId")
                         .HasColumnType("int");
 
                     b.Property<int>("Grade")
                         .HasColumnType("int");
 
-                    b.HasKey("Stud_Id", "Course_Id");
+                    b.HasKey("StudentId", "CourseId");
+
+                    b.HasIndex("CourseId");
 
                     b.ToTable("Studs_Courses");
                 });
@@ -155,7 +163,7 @@ namespace EF01.Migrations
                     b.Property<int>("Age")
                         .HasColumnType("int");
 
-                    b.Property<int>("Dept_Id")
+                    b.Property<int>("DepartmentId")
                         .HasColumnType("int");
 
                     b.Property<string>("FName")
@@ -167,6 +175,8 @@ namespace EF01.Migrations
                         .HasColumnType("nvarchar(max)");
 
                     b.HasKey("Id");
+
+                    b.HasIndex("DepartmentId");
 
                     b.ToTable("Students");
                 });
@@ -186,6 +196,86 @@ namespace EF01.Migrations
                     b.HasKey("Id");
 
                     b.ToTable("Topics");
+                });
+
+            modelBuilder.Entity("EF01.Course", b =>
+                {
+                    b.HasOne("EF01.Topic", "Topic")
+                        .WithMany()
+                        .HasForeignKey("Top_Id")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("Topic");
+                });
+
+            modelBuilder.Entity("EF01.Course_Inst", b =>
+                {
+                    b.HasOne("EF01.Course", null)
+                        .WithMany("Instructors")
+                        .HasForeignKey("Course_Id")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.HasOne("EF01.Instructor", null)
+                        .WithMany("Courses")
+                        .HasForeignKey("Inst_Id")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+                });
+
+            modelBuilder.Entity("EF01.Department", b =>
+                {
+                    b.HasOne("EF01.Instructor", "Instructor")
+                        .WithMany()
+                        .HasForeignKey("Ins_Id")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("Instructor");
+                });
+
+            modelBuilder.Entity("EF01.Stud_Course", b =>
+                {
+                    b.HasOne("EF01.Course", null)
+                        .WithMany("Students")
+                        .HasForeignKey("CourseId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.HasOne("EF01.Student", null)
+                        .WithMany("Courses")
+                        .HasForeignKey("StudentId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+                });
+
+            modelBuilder.Entity("EF01.Student", b =>
+                {
+                    b.HasOne("EF01.Department", "Department")
+                        .WithMany()
+                        .HasForeignKey("DepartmentId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("Department");
+                });
+
+            modelBuilder.Entity("EF01.Course", b =>
+                {
+                    b.Navigation("Instructors");
+
+                    b.Navigation("Students");
+                });
+
+            modelBuilder.Entity("EF01.Instructor", b =>
+                {
+                    b.Navigation("Courses");
+                });
+
+            modelBuilder.Entity("EF01.Student", b =>
+                {
+                    b.Navigation("Courses");
                 });
 #pragma warning restore 612, 618
         }

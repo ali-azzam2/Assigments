@@ -13,6 +13,7 @@ namespace EF01.Configurations
         public void Configure(EntityTypeBuilder<Course_Inst> builder)
         {
             builder.HasKey(ci => new { ci.Course_Id, ci.Inst_Id });
+            
         }
     }
 }

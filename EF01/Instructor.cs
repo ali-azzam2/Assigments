@@ -18,5 +18,7 @@ namespace EF01
 
         public int Dept_Id { get; set; } // FK
 
+        public List<Course_Inst> Courses { get; set; }
+
     }
 }
