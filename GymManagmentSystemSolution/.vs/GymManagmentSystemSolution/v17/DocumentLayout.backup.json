@@ -1,0 +1,156 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\DotnetProjecs\\GymSystemMVC\\GymManagmentSystemSolution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D9F9924B-A355-4FB7-8380-77B48E26D7D2}|GymManagementBLL\\GymManagementBLL.csproj|e:\\dotnetprojecs\\gymsystemmvc\\gymmanagmentsystemsolution\\gymmanagementbll\\services\\classes\\trainerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9F9924B-A355-4FB7-8380-77B48E26D7D2}|GymManagementBLL\\GymManagementBLL.csproj|solutionrelative:gymmanagementbll\\services\\classes\\trainerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9F9924B-A355-4FB7-8380-77B48E26D7D2}|GymManagementBLL\\GymManagementBLL.csproj|e:\\dotnetprojecs\\gymsystemmvc\\gymmanagmentsystemsolution\\gymmanagementbll\\services\\classes\\memberservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9F9924B-A355-4FB7-8380-77B48E26D7D2}|GymManagementBLL\\GymManagementBLL.csproj|solutionrelative:gymmanagementbll\\services\\classes\\memberservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9F9924B-A355-4FB7-8380-77B48E26D7D2}|GymManagementBLL\\GymManagementBLL.csproj|e:\\dotnetprojecs\\gymsystemmvc\\gymmanagmentsystemsolution\\gymmanagementbll\\viewmodels\\trainerviewmodels\\trainerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9F9924B-A355-4FB7-8380-77B48E26D7D2}|GymManagementBLL\\GymManagementBLL.csproj|solutionrelative:gymmanagementbll\\viewmodels\\trainerviewmodels\\trainerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9F9924B-A355-4FB7-8380-77B48E26D7D2}|GymManagementBLL\\GymManagementBLL.csproj|e:\\dotnetprojecs\\gymsystemmvc\\gymmanagmentsystemsolution\\gymmanagementbll\\services\\interfaces\\itrainerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9F9924B-A355-4FB7-8380-77B48E26D7D2}|GymManagementBLL\\GymManagementBLL.csproj|solutionrelative:gymmanagementbll\\services\\interfaces\\itrainerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9F9924B-A355-4FB7-8380-77B48E26D7D2}|GymManagementBLL\\GymManagementBLL.csproj|e:\\dotnetprojecs\\gymsystemmvc\\gymmanagmentsystemsolution\\gymmanagementbll\\services\\interfaces\\imemberservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9F9924B-A355-4FB7-8380-77B48E26D7D2}|GymManagementBLL\\GymManagementBLL.csproj|solutionrelative:gymmanagementbll\\services\\interfaces\\imemberservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9F9924B-A355-4FB7-8380-77B48E26D7D2}|GymManagementBLL\\GymManagementBLL.csproj|e:\\dotnetprojecs\\gymsystemmvc\\gymmanagmentsystemsolution\\gymmanagementbll\\viewmodels\\memberviewmodels\\membertoupdateviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9F9924B-A355-4FB7-8380-77B48E26D7D2}|GymManagementBLL\\GymManagementBLL.csproj|solutionrelative:gymmanagementbll\\viewmodels\\memberviewmodels\\membertoupdateviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9F9924B-A355-4FB7-8380-77B48E26D7D2}|GymManagementBLL\\GymManagementBLL.csproj|e:\\dotnetprojecs\\gymsystemmvc\\gymmanagmentsystemsolution\\gymmanagementbll\\viewmodels\\planviewmodels\\updateplanviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9F9924B-A355-4FB7-8380-77B48E26D7D2}|GymManagementBLL\\GymManagementBLL.csproj|solutionrelative:gymmanagementbll\\viewmodels\\planviewmodels\\updateplanviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9F9924B-A355-4FB7-8380-77B48E26D7D2}|GymManagementBLL\\GymManagementBLL.csproj|e:\\dotnetprojecs\\gymsystemmvc\\gymmanagmentsystemsolution\\gymmanagementbll\\viewmodels\\trainerviewmodels\\updatetrainerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9F9924B-A355-4FB7-8380-77B48E26D7D2}|GymManagementBLL\\GymManagementBLL.csproj|solutionrelative:gymmanagementbll\\viewmodels\\trainerviewmodels\\updatetrainerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UpdatePlanViewModel.cs",
+              "DocumentMoniker": "E:\\DotnetProjecs\\GymSystemMVC\\GymManagmentSystemSolution\\GymManagementBLL\\ViewModels\\PlanViewModels\\UpdatePlanViewModel.cs",
+              "RelativeDocumentMoniker": "GymManagementBLL\\ViewModels\\PlanViewModels\\UpdatePlanViewModel.cs",
+              "ToolTip": "E:\\DotnetProjecs\\GymSystemMVC\\GymManagmentSystemSolution\\GymManagementBLL\\ViewModels\\PlanViewModels\\UpdatePlanViewModel.cs",
+              "RelativeToolTip": "GymManagementBLL\\ViewModels\\PlanViewModels\\UpdatePlanViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T00:13:25.161Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TrainerViewModel.cs",
+              "DocumentMoniker": "E:\\DotnetProjecs\\GymSystemMVC\\GymManagmentSystemSolution\\GymManagementBLL\\ViewModels\\TrainerViewModels\\TrainerViewModel.cs",
+              "RelativeDocumentMoniker": "GymManagementBLL\\ViewModels\\TrainerViewModels\\TrainerViewModel.cs",
+              "ToolTip": "E:\\DotnetProjecs\\GymSystemMVC\\GymManagmentSystemSolution\\GymManagementBLL\\ViewModels\\TrainerViewModels\\TrainerViewModel.cs",
+              "RelativeToolTip": "GymManagementBLL\\ViewModels\\TrainerViewModels\\TrainerViewModel.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T00:06:53.61Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MemberService.cs",
+              "DocumentMoniker": "E:\\DotnetProjecs\\GymSystemMVC\\GymManagmentSystemSolution\\GymManagementBLL\\Services\\Classes\\MemberService.cs",
+              "RelativeDocumentMoniker": "GymManagementBLL\\Services\\Classes\\MemberService.cs",
+              "ToolTip": "E:\\DotnetProjecs\\GymSystemMVC\\GymManagmentSystemSolution\\GymManagementBLL\\Services\\Classes\\MemberService.cs",
+              "RelativeToolTip": "GymManagementBLL\\Services\\Classes\\MemberService.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAgwKIAAABcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T23:57:17.503Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TrainerService.cs",
+              "DocumentMoniker": "E:\\DotnetProjecs\\GymSystemMVC\\GymManagmentSystemSolution\\GymManagementBLL\\Services\\Classes\\TrainerService.cs",
+              "RelativeDocumentMoniker": "GymManagementBLL\\Services\\Classes\\TrainerService.cs",
+              "ToolTip": "E:\\DotnetProjecs\\GymSystemMVC\\GymManagmentSystemSolution\\GymManagementBLL\\Services\\Classes\\TrainerService.cs",
+              "RelativeToolTip": "GymManagementBLL\\Services\\Classes\\TrainerService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T23:56:43.113Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IMemberService.cs",
+              "DocumentMoniker": "E:\\DotnetProjecs\\GymSystemMVC\\GymManagmentSystemSolution\\GymManagementBLL\\Services\\Interfaces\\IMemberService.cs",
+              "RelativeDocumentMoniker": "GymManagementBLL\\Services\\Interfaces\\IMemberService.cs",
+              "ToolTip": "E:\\DotnetProjecs\\GymSystemMVC\\GymManagmentSystemSolution\\GymManagementBLL\\Services\\Interfaces\\IMemberService.cs",
+              "RelativeToolTip": "GymManagementBLL\\Services\\Interfaces\\IMemberService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA0AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T23:55:12.094Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ITrainerService.cs",
+              "DocumentMoniker": "E:\\DotnetProjecs\\GymSystemMVC\\GymManagmentSystemSolution\\GymManagementBLL\\Services\\Interfaces\\ITrainerService.cs",
+              "RelativeDocumentMoniker": "GymManagementBLL\\Services\\Interfaces\\ITrainerService.cs",
+              "ToolTip": "E:\\DotnetProjecs\\GymSystemMVC\\GymManagmentSystemSolution\\GymManagementBLL\\Services\\Interfaces\\ITrainerService.cs",
+              "RelativeToolTip": "GymManagementBLL\\Services\\Interfaces\\ITrainerService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T23:54:49.442Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MemberToUpdateViewModel.cs",
+              "DocumentMoniker": "E:\\DotnetProjecs\\GymSystemMVC\\GymManagmentSystemSolution\\GymManagementBLL\\ViewModels\\MemberViewModels\\MemberToUpdateViewModel.cs",
+              "RelativeDocumentMoniker": "GymManagementBLL\\ViewModels\\MemberViewModels\\MemberToUpdateViewModel.cs",
+              "ToolTip": "E:\\DotnetProjecs\\GymSystemMVC\\GymManagmentSystemSolution\\GymManagementBLL\\ViewModels\\MemberViewModels\\MemberToUpdateViewModel.cs",
+              "RelativeToolTip": "GymManagementBLL\\ViewModels\\MemberViewModels\\MemberToUpdateViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T23:54:44.122Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UpdateTrainerViewModel.cs",
+              "DocumentMoniker": "E:\\DotnetProjecs\\GymSystemMVC\\GymManagmentSystemSolution\\GymManagementBLL\\ViewModels\\TrainerViewModels\\UpdateTrainerViewModel.cs",
+              "RelativeDocumentMoniker": "GymManagementBLL\\ViewModels\\TrainerViewModels\\UpdateTrainerViewModel.cs",
+              "ToolTip": "E:\\DotnetProjecs\\GymSystemMVC\\GymManagmentSystemSolution\\GymManagementBLL\\ViewModels\\TrainerViewModels\\UpdateTrainerViewModel.cs",
+              "RelativeToolTip": "GymManagementBLL\\ViewModels\\TrainerViewModels\\UpdateTrainerViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T23:54:43.022Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

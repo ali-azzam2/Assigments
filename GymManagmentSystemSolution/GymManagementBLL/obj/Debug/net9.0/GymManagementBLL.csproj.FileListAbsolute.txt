@@ -1,0 +1,15 @@
+E:\DotnetProjecs\GymSystemMVC\GymManagmentSystemSolution\GymManagementBLL\bin\Debug\net9.0\GymManagementBLL.deps.json
+E:\DotnetProjecs\GymSystemMVC\GymManagmentSystemSolution\GymManagementBLL\bin\Debug\net9.0\GymManagementBLL.dll
+E:\DotnetProjecs\GymSystemMVC\GymManagmentSystemSolution\GymManagementBLL\bin\Debug\net9.0\GymManagementBLL.pdb
+E:\DotnetProjecs\GymSystemMVC\GymManagmentSystemSolution\GymManagementBLL\obj\Debug\net9.0\GymManagementBLL.GeneratedMSBuildEditorConfig.editorconfig
+E:\DotnetProjecs\GymSystemMVC\GymManagmentSystemSolution\GymManagementBLL\obj\Debug\net9.0\GymManagementBLL.AssemblyInfoInputs.cache
+E:\DotnetProjecs\GymSystemMVC\GymManagmentSystemSolution\GymManagementBLL\obj\Debug\net9.0\GymManagementBLL.AssemblyInfo.cs
+E:\DotnetProjecs\GymSystemMVC\GymManagmentSystemSolution\GymManagementBLL\obj\Debug\net9.0\GymManagementBLL.csproj.CoreCompileInputs.cache
+E:\DotnetProjecs\GymSystemMVC\GymManagmentSystemSolution\GymManagementBLL\obj\Debug\net9.0\GymManagementBLL.dll
+E:\DotnetProjecs\GymSystemMVC\GymManagmentSystemSolution\GymManagementBLL\obj\Debug\net9.0\refint\GymManagementBLL.dll
+E:\DotnetProjecs\GymSystemMVC\GymManagmentSystemSolution\GymManagementBLL\obj\Debug\net9.0\GymManagementBLL.pdb
+E:\DotnetProjecs\GymSystemMVC\GymManagmentSystemSolution\GymManagementBLL\obj\Debug\net9.0\ref\GymManagementBLL.dll
+E:\DotnetProjecs\GymSystemMVC\GymManagmentSystemSolution\GymManagementBLL\bin\Debug\net9.0\GymManagementDAL.dll
+E:\DotnetProjecs\GymSystemMVC\GymManagmentSystemSolution\GymManagementBLL\bin\Debug\net9.0\GymManagementDAL.pdb
+E:\DotnetProjecs\GymSystemMVC\GymManagmentSystemSolution\GymManagementBLL\obj\Debug\net9.0\GymManagementBLL.csproj.AssemblyReference.cache
+E:\DotnetProjecs\GymSystemMVC\GymManagmentSystemSolution\GymManagementBLL\obj\Debug\net9.0\GymManag.CEDF2700.Up2Date
