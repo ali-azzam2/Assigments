@@ -231,3 +231,11 @@ E:\DotnetProjecs\GymSystemMVC\GymManagmentSystemSolution\GymManagmentPL\bin\Debu
 E:\DotnetProjecs\GymSystemMVC\GymManagmentSystemSolution\GymManagmentPL\bin\Debug\net9.0\GymManagementBLL.pdb
 E:\DotnetProjecs\GymSystemMVC\GymManagmentSystemSolution\GymManagmentPL\bin\Debug\net9.0\GymManagementDAL.pdb
 E:\DotnetProjecs\GymSystemMVC\GymManagmentSystemSolution\GymManagmentPL\obj\Debug\net9.0\GymManagementPL.csproj.AssemblyReference.cache
+E:\DotnetProjecs\GymSystemMVC\GymManagmentSystemSolution\GymManagmentPL\obj\Debug\net9.0\GymManagementPL.sourcelink.json
+E:\DotnetProjecs\GymSystemMVC\GymManagmentSystemSolution\GymManagmentPL\bin\Debug\net9.0\AutoMapper.dll
+E:\DotnetProjecs\GymSystemMVC\GymManagmentSystemSolution\GymManagmentPL\obj\Debug\net9.0\compressed\4h0y8zhcj7-cs177f8mgi.gz
+E:\DotnetProjecs\GymSystemMVC\GymManagmentSystemSolution\GymManagmentPL\obj\Debug\net9.0\compressed\afnddgx2v4-hby4qdiqxa.gz
+E:\DotnetProjecs\GymSystemMVC\GymManagmentSystemSolution\GymManagmentPL\obj\Debug\net9.0\compressed\p4lsgl2goe-hdzsx2y574.gz
+E:\DotnetProjecs\GymSystemMVC\GymManagmentSystemSolution\GymManagmentPL\obj\Debug\net9.0\compressed\k1ywkh131b-2e5a8bg0c5.gz
+E:\DotnetProjecs\GymSystemMVC\GymManagmentSystemSolution\GymManagmentPL\obj\Debug\net9.0\compressed\335os3bat5-1h4uos7qn0.gz
+E:\DotnetProjecs\GymSystemMVC\GymManagmentSystemSolution\GymManagmentPL\obj\Debug\net9.0\compressed\729bykujxt-i0bcznn6uu.gz

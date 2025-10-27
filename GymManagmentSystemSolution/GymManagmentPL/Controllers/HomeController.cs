@@ -1,32 +1,40 @@
-using System.Diagnostics;
-using GymManagementPL.Models;
+﻿using GymManagementBLL.Services.Interfaces;
 using Microsoft.AspNetCore.Mvc;
 
 namespace GymManagementPL.Controllers
 {
     public class HomeController : Controller
     {
-        private readonly ILogger<HomeController> _logger;
+        private readonly IAnalyticsService _analyticsService;
 
-        public HomeController(ILogger<HomeController> logger)
+        //[NonAction]
+
+        #region Return Types
+        /*
+        ViewResult -> view page;
+        EmptyResult -> Nothing;
+        RedirectResult -> Another action or Url
+        JsonResult -> Data in Json Format -- often in API or AJAX
+        ContentResult -> Text or Html content
+        FileResult -> Return A downloadable File
+        */
+        #endregion
+
+        public HomeController(IAnalyticsService analyticsService)
         {
-            _logger = logger;
+            _analyticsService = analyticsService;
         }
-
         public IActionResult Index()
         {
-            return View();
+            var data = _analyticsService.GetAnalyticsData();
+            return View(data);
         }
 
-        public IActionResult Privacy()
+        public FileResult DownloadFile()
         {
-            return View();
-        }
-
-        [ResponseCache(Duration = 0, Location = ResponseCacheLocation.None, NoStore = true)]
-        public IActionResult Error()
-        {
-            return View(new ErrorViewModel { RequestId = Activity.Current?.Id ?? HttpContext.TraceIdentifier });
+            var FilePath = Path.Combine(Directory.GetCurrentDirectory(), "wwwroot", "css", "site.css");
+            var FileBytes = System.IO.File.ReadAllText(FilePath);
+            return File(FileBytes, "text/css", "DownloadableFile.css"); // it accept byteArray not string
         }
     }
 }

@@ -10,3 +10,4 @@ E:\DotnetProjecs\GymSystemMVC\GymManagmentSystemSolution\GymManagementDAL\obj\De
 E:\DotnetProjecs\GymSystemMVC\GymManagmentSystemSolution\GymManagementDAL\obj\Debug\net9.0\refint\GymManagementDAL.dll
 E:\DotnetProjecs\GymSystemMVC\GymManagmentSystemSolution\GymManagementDAL\obj\Debug\net9.0\GymManagementDAL.pdb
 E:\DotnetProjecs\GymSystemMVC\GymManagmentSystemSolution\GymManagementDAL\obj\Debug\net9.0\ref\GymManagementDAL.dll
+E:\DotnetProjecs\GymSystemMVC\GymManagmentSystemSolution\GymManagementDAL\obj\Debug\net9.0\GymManagementDAL.sourcelink.json

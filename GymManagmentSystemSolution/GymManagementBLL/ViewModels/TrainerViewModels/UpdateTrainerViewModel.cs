@@ -1,4 +1,5 @@
-﻿using System;
+﻿using GymManagementDAL.Entities.Enums;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel.DataAnnotations;
 using System.Linq;
@@ -35,7 +36,9 @@ namespace GymManagementBLL.ViewModels.TrainerViewModels
         [RegularExpression(@"^[a-zA-z\s]+$", ErrorMessage = "City Can Contains Only Letters And Spaces")]
         public string City { get; set; } = null!;
 
+
         [Required(ErrorMessage = "Speciality Is Required")]
-        public string Speciality { get; set; } = null!;
+        [EnumDataType(typeof(Specialities))]
+        public Specialities Specialities { get; set; }
     }
 }

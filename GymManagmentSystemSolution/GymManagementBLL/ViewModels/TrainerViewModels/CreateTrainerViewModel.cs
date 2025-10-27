@@ -48,6 +48,7 @@ namespace GymManagementBLL.ViewModels.TrainerViewModels
         public string City { get; set; } = null!;
 
         [Required(ErrorMessage = "Speciality Is Required")]
-        public string Speciality {  get; set; } = null!;
+        [EnumDataType(typeof(Specialities))]
+        public Specialities Specialities {  get; set; }
     }
 }

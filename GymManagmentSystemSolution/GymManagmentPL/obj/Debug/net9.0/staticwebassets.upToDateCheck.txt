@@ -1,15 +1,19 @@
 E:\DotnetProjecs\GymSystemMVC\GymManagmentSystemSolution\GymManagmentPL\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js.map
 E:\DotnetProjecs\GymSystemMVC\GymManagmentSystemSolution\GymManagmentPL\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css.map
+E:\DotnetProjecs\GymSystemMVC\GymManagmentSystemSolution\GymManagmentPL\wwwroot\images\star.svg
 E:\DotnetProjecs\GymSystemMVC\GymManagmentSystemSolution\GymManagmentPL\wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.min.js
 E:\DotnetProjecs\GymSystemMVC\GymManagmentSystemSolution\GymManagmentPL\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css.map
 E:\DotnetProjecs\GymSystemMVC\GymManagmentSystemSolution\GymManagmentPL\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css
+E:\DotnetProjecs\GymSystemMVC\GymManagmentSystemSolution\GymManagmentPL\wwwroot\Files\categories.json
 E:\DotnetProjecs\GymSystemMVC\GymManagmentSystemSolution\GymManagmentPL\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js
+E:\DotnetProjecs\GymSystemMVC\GymManagmentSystemSolution\GymManagmentPL\wwwroot\images\why us images.svg
 E:\DotnetProjecs\GymSystemMVC\GymManagmentSystemSolution\GymManagmentPL\wwwroot\lib\jquery-validation\dist\jquery.validate.min.js
 E:\DotnetProjecs\GymSystemMVC\GymManagmentSystemSolution\GymManagmentPL\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css
 E:\DotnetProjecs\GymSystemMVC\GymManagmentSystemSolution\GymManagmentPL\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js
 E:\DotnetProjecs\GymSystemMVC\GymManagmentSystemSolution\GymManagmentPL\wwwroot\lib\bootstrap\dist\js\bootstrap.js.map
 E:\DotnetProjecs\GymSystemMVC\GymManagmentSystemSolution\GymManagmentPL\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css
 E:\DotnetProjecs\GymSystemMVC\GymManagmentSystemSolution\GymManagmentPL\wwwroot\lib\jquery\dist\jquery.min.map
+E:\DotnetProjecs\GymSystemMVC\GymManagmentSystemSolution\GymManagmentPL\wwwroot\Files\plans.json
 E:\DotnetProjecs\GymSystemMVC\GymManagmentSystemSolution\GymManagmentPL\wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.js
 E:\DotnetProjecs\GymSystemMVC\GymManagmentSystemSolution\GymManagmentPL\wwwroot\lib\jquery\dist\jquery.min.js
 E:\DotnetProjecs\GymSystemMVC\GymManagmentSystemSolution\GymManagmentPL\wwwroot\lib\bootstrap\dist\js\bootstrap.js
@@ -31,6 +35,7 @@ E:\DotnetProjecs\GymSystemMVC\GymManagmentSystemSolution\GymManagmentPL\wwwroot\
 E:\DotnetProjecs\GymSystemMVC\GymManagmentSystemSolution\GymManagmentPL\wwwroot\lib\bootstrap\dist\js\bootstrap.min.js
 E:\DotnetProjecs\GymSystemMVC\GymManagmentSystemSolution\GymManagmentPL\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css
 E:\DotnetProjecs\GymSystemMVC\GymManagmentSystemSolution\GymManagmentPL\wwwroot\lib\jquery-validation\dist\additional-methods.min.js
+E:\DotnetProjecs\GymSystemMVC\GymManagmentSystemSolution\GymManagmentPL\wwwroot\images\icon.svg
 E:\DotnetProjecs\GymSystemMVC\GymManagmentSystemSolution\GymManagmentPL\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css
 E:\DotnetProjecs\GymSystemMVC\GymManagmentSystemSolution\GymManagmentPL\wwwroot\lib\bootstrap\dist\css\bootstrap.css.map
 E:\DotnetProjecs\GymSystemMVC\GymManagmentSystemSolution\GymManagmentPL\wwwroot\lib\bootstrap\dist\css\bootstrap.css
@@ -42,6 +47,7 @@ E:\DotnetProjecs\GymSystemMVC\GymManagmentSystemSolution\GymManagmentPL\wwwroot\
 E:\DotnetProjecs\GymSystemMVC\GymManagmentSystemSolution\GymManagmentPL\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css.map
 E:\DotnetProjecs\GymSystemMVC\GymManagmentSystemSolution\GymManagmentPL\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css
 E:\DotnetProjecs\GymSystemMVC\GymManagmentSystemSolution\GymManagmentPL\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css
+E:\DotnetProjecs\GymSystemMVC\GymManagmentSystemSolution\GymManagmentPL\wwwroot\css\style.css
 E:\DotnetProjecs\GymSystemMVC\GymManagmentSystemSolution\GymManagmentPL\wwwroot\lib\jquery\dist\jquery.slim.min.map
 E:\DotnetProjecs\GymSystemMVC\GymManagmentSystemSolution\GymManagmentPL\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css.map
 E:\DotnetProjecs\GymSystemMVC\GymManagmentSystemSolution\GymManagmentPL\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css.map
@@ -61,7 +67,38 @@ E:\DotnetProjecs\GymSystemMVC\GymManagmentSystemSolution\GymManagmentPL\wwwroot\
 E:\DotnetProjecs\GymSystemMVC\GymManagmentSystemSolution\GymManagmentPL\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css.map
 E:\DotnetProjecs\GymSystemMVC\GymManagmentSystemSolution\GymManagmentPL\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css.map
 wwwroot\css\site.css
+wwwroot\css\style.css
 wwwroot\favicon.ico
+wwwroot\Files\categories.json
+wwwroot\Files\plans.json
+wwwroot\images\about p1.jpg
+wwwroot\images\about p2.jpg
+wwwroot\images\about p3.jpg
+wwwroot\images\action dots.jpg
+wwwroot\images\card-header.jpg
+wwwroot\images\dumbbell.jpg
+wwwroot\images\edit.jpg
+wwwroot\images\Ellipse 7.jpg
+wwwroot\images\facebook-f.jpg
+wwwroot\images\feature icon.jpg
+wwwroot\images\icon.jpg
+wwwroot\images\icon.svg
+wwwroot\images\info 1.jpg
+wwwroot\images\line-md_phone-filled.jpg
+wwwroot\images\logo.jpg
+wwwroot\images\mdi_whatsapp.jpg
+wwwroot\images\message icon.jpg
+wwwroot\images\phone icon.jpg
+wwwroot\images\search icon.jpg
+wwwroot\images\star.svg
+wwwroot\images\Theo Vance.jpg
+wwwroot\images\twitter.jpg
+wwwroot\images\why us images.jpg
+wwwroot\images\why us images.svg
+wwwroot\images\workout 1.jpg
+wwwroot\images\workout 2.jpg
+wwwroot\images\workout 3.jpg
+wwwroot\images\x-circle 1.jpg
 wwwroot\js\site.js
 wwwroot\lib\bootstrap\dist\css\bootstrap.css
 wwwroot\lib\bootstrap\dist\css\bootstrap.css.map

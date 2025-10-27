@@ -13,3 +13,4 @@ E:\DotnetProjecs\GymSystemMVC\GymManagmentSystemSolution\GymManagementBLL\bin\De
 E:\DotnetProjecs\GymSystemMVC\GymManagmentSystemSolution\GymManagementBLL\bin\Debug\net9.0\GymManagementDAL.pdb
 E:\DotnetProjecs\GymSystemMVC\GymManagmentSystemSolution\GymManagementBLL\obj\Debug\net9.0\GymManagementBLL.csproj.AssemblyReference.cache
 E:\DotnetProjecs\GymSystemMVC\GymManagmentSystemSolution\GymManagementBLL\obj\Debug\net9.0\GymManag.CEDF2700.Up2Date
+E:\DotnetProjecs\GymSystemMVC\GymManagmentSystemSolution\GymManagementBLL\obj\Debug\net9.0\GymManagementBLL.sourcelink.json

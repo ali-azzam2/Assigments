@@ -85,7 +85,7 @@ namespace GymManagementBLL.Services.Classes
         public IEnumerable<MemberViewModel> GetAllMembers()
         {
             var Members = _unitOfWork.GetRepository<Member>().GetAll();
-            if (Members.IsNullOrEmpty()) return [];
+            if (!Members.Any()) return [];
 
             return Members.Select(M => new MemberViewModel
             {

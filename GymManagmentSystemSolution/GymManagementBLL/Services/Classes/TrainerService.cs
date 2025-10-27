@@ -35,7 +35,7 @@ namespace GymManagementBLL.Services.Classes
                     DateOfBirth = createdTrainer.DateOfBirth,
                     Gender = createdTrainer.Gender,
                     Name = createdTrainer.Name,
-                    Specialities = (Specialities)Enum.Parse(typeof(Specialities), createdTrainer.Speciality),
+                    Specialities = createdTrainer.Specialities,
                     UpdatedAt = DateTime.Now,
                 };
                 _unitOfWork.GetRepository<Trainer>().Add(trainer);
@@ -64,7 +64,7 @@ namespace GymManagementBLL.Services.Classes
         public IEnumerable<TrainerViewModel> GetAllTrainers()
         {
             var Trainers = _unitOfWork.GetRepository<Trainer>().GetAll();
-            if (Trainers.IsNullOrEmpty()) return [];
+            if (!Trainers.Any()) return [];
 
             return Trainers.Select(T => new TrainerViewModel
             {
@@ -72,7 +72,7 @@ namespace GymManagementBLL.Services.Classes
                  Name = T.Name,
                  Email = T.Email,
                  Phone = T.Phone,
-                 Specialization = T.Specialities.ToString(),
+                 Specialities = T.Specialities.ToString(),
             });
         }
 
@@ -83,11 +83,12 @@ namespace GymManagementBLL.Services.Classes
 
             return new TrainerViewModel
             {
-                Id = trainer.Id,
+                //Id = trainer.Id,
                 Name = trainer.Name,
                 Email = trainer.Email,
                 Phone = trainer.Phone,
-                Address = $"{trainer.Address.BuildingNumber} - {trainer.Address.Street} - {trainer.Address.City}"
+                Specialities = trainer.Specialities.ToString(),
+                // Address = $"{trainer.Address.BuildingNumber} - {trainer.Address.Street} - {trainer.Address.City}"
             };
         }
 
@@ -98,11 +99,11 @@ namespace GymManagementBLL.Services.Classes
 
             return new UpdateTrainerViewModel
             {
-                Name = trainer.Name,
+                Name = trainer.Name, // For Display
                 Email = trainer.Email,
                 Phone = trainer.Phone,
                 BuildingNumber = trainer.Address.BuildingNumber,
-                Speciality = trainer.Specialities.ToString(),
+                Specialities = trainer.Specialities,
                 City = trainer.Address.City,
                 Street = trainer.Address.Street,
             };
@@ -118,7 +119,7 @@ namespace GymManagementBLL.Services.Classes
             trainer.Address.BuildingNumber = updatedTrainer.BuildingNumber;
             trainer.Address.Street = updatedTrainer.Street;
             trainer.Address.City = updatedTrainer.City;
-            trainer.Specialities = (Specialities)Enum.Parse(typeof(Specialities), updatedTrainer.Speciality)
+            trainer.Specialities = updatedTrainer.Specialities;
             trainer.UpdatedAt = DateTime.Now;
 
             _unitOfWork.GetRepository<Trainer>().Update(trainer);

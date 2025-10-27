@@ -127,7 +127,7 @@ namespace GymManagementDAL.Data.Migrations
                         {
                             t.HasCheckConstraint("GymUserValidEmailCheck", "Email Like '_%@_%._%'");
 
-                            t.HasCheckConstraint("GymUserValidPhoneCheck", "Phone Like '01@' and Phone Not Like '%[^0-9]%'");
+                            t.HasCheckConstraint("GymUserValidPhoneCheck", "Phone Like '01%' and Phone Not Like '%[^0-9]%'");
                         });
                 });
 
@@ -328,7 +328,7 @@ namespace GymManagementDAL.Data.Migrations
                             t.HasCheckConstraint("GymUserValidEmailCheck", "Email Like '_%@_%._%'")
                                 .HasName("GymUserValidEmailCheck1");
 
-                            t.HasCheckConstraint("GymUserValidPhoneCheck", "Phone Like '01@' and Phone Not Like '%[^0-9]%'")
+                            t.HasCheckConstraint("GymUserValidPhoneCheck", "Phone Like '01%' and Phone Not Like '%[^0-9]%'")
                                 .HasName("GymUserValidPhoneCheck1");
                         });
                 });
@@ -417,21 +417,21 @@ namespace GymManagementDAL.Data.Migrations
 
             modelBuilder.Entity("GymManagementDAL.Entities.Session", b =>
                 {
-                    b.HasOne("GymManagementDAL.Entities.Category", "SessionCategory")
+                    b.HasOne("GymManagementDAL.Entities.Category", "Category")
                         .WithMany("Sessions")
                         .HasForeignKey("CategoryId")
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
 
-                    b.HasOne("GymManagementDAL.Entities.Trainer", "SessionTrainer")
+                    b.HasOne("GymManagementDAL.Entities.Trainer", "Trainer")
                         .WithMany("Sessions")
                         .HasForeignKey("TrainerId")
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
 
-                    b.Navigation("SessionCategory");
+                    b.Navigation("Category");
 
-                    b.Navigation("SessionTrainer");
+                    b.Navigation("Trainer");
                 });
 
             modelBuilder.Entity("GymManagementDAL.Entities.Trainer", b =>

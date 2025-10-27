@@ -1,4 +1,8 @@
+using GymManagementBLL;
+using GymManagementBLL.Services.Classes;
+using GymManagementBLL.Services.Interfaces;
 using GymManagementDAL.Data.Contexts;
+using GymManagementDAL.Data.DataSeed;
 using GymManagementDAL.Repositories.Classes;
 using GymManagementDAL.Repositories.Interfaces;
 using Microsoft.EntityFrameworkCore;
@@ -31,9 +35,27 @@ namespace GymManagementPL
             //builder.Services.AddScoped<IPlanRepository, PlanRepository>(); // use generive of AddScoped because the Plan is not generic 
             #endregion
 
+            builder.Services.AddScoped<ISessionRepository,SessionRepository>();
             builder.Services.AddScoped<IUnitOfWork, UnitOfWork>();
+            builder.Services.AddAutoMapper(A => A.AddProfile(new MappingProfiles()));
+            builder.Services.AddScoped<IAnalyticsService, AnalyticsService>();
 
             var app = builder.Build();
+
+
+            #region Migrate Database - Data Seeding
+            using var scope = app.Services.CreateScope();
+            var dbContext = scope.ServiceProvider.GetRequiredService<GymDbContext>();
+            var PendingMigrations = dbContext.Database.GetPendingMigrations();
+            if(PendingMigrations?.Any() ?? false)
+                dbContext.Database.Migrate();
+
+            GymDbContextSeeding.SeedData(dbContext);
+
+
+            #endregion
+
+
 
             // Configure the HTTP request pipeline.
             if (!app.Environment.IsDevelopment())
@@ -49,9 +71,16 @@ namespace GymManagementPL
             app.UseAuthorization();
 
             app.MapStaticAssets();
+
+            app.MapControllerRoute(
+                name: "Trainers", // It can use in RedirectToRoute in action -> redirect RedirectToAcgion("Trainers") or RedirectToAcgion("Trainers", new {action "GetTrainers"})
+                pattern: "coach/{action}", // if we type coach it will go to defaults
+                defaults: new { controller = "Trainer", action = "Index" }
+                );
+
             app.MapControllerRoute(
                 name: "default",
-                pattern: "{controller=Home}/{action=Index}/{id?}")
+                pattern: "{controller=Home}/{action=Index}/{id?}") // can add constrain id:int?
                 .WithStaticAssets();
 
             app.Run();

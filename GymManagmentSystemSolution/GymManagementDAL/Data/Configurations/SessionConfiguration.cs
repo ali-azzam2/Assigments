@@ -16,12 +16,12 @@ namespace GymManagementDAL.Data.Configurations
             // One to many Realtions is not needed here but for not conflict if we add more relations
 
             // Session - Category
-            builder.HasOne(S => S.SessionCategory)
+            builder.HasOne(S => S.Category)
                 .WithMany(C => C.Sessions)
                 .HasForeignKey(S => S.CategoryId);
 
             // Session - Trainer
-            builder.HasOne(S => S.SessionTrainer)
+            builder.HasOne(S => S.Trainer)
                    .WithMany(T => T.Sessions)
                    .HasForeignKey(S => S.TrainerId);
         }

@@ -23,7 +23,7 @@ namespace GymManagementDAL.Data.Configurations
             builder.ToTable(Tb =>
             {
                 Tb.HasCheckConstraint("GymUserValidEmailCheck", "Email Like '_%@_%._%'");
-                Tb.HasCheckConstraint("GymUserValidPhoneCheck", "Phone Like '01@' and Phone Not Like '%[^0-9]%'"); // just numbers
+                Tb.HasCheckConstraint("GymUserValidPhoneCheck", "Phone Like '01%' and Phone Not Like '%[^0-9]%'"); // just numbers
             });
 
             builder.HasIndex(U => U.Email).IsUnique();

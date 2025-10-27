@@ -19,7 +19,7 @@ namespace GymManagementBLL.Services.Classes
         public IEnumerable<PlanViewModel> GetAllPlans()
         {
             var Plans = _unitOfWork.GetRepository<Plan>().GetAll();
-            if (Plans.IsNullOrEmpty()) return [];
+            if (!Plans.Any()) return [];
 
             return Plans.Select(P => new PlanViewModel
             {
