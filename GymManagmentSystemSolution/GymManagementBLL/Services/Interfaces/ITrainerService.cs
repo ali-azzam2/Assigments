@@ -1,15 +1,14 @@
 ﻿using GymManagementBLL.ViewModels.TrainerViewModels;
 
-namespace GymManagementBLL.Services.Interfaces
+namespace GymManagementSystemBLL.Services.Interfaces
 {
-    internal interface ITrainerService
+    public interface ITrainerService
     {
         IEnumerable<TrainerViewModel> GetAllTrainers();
-        TrainerViewModel? GetTrainerDetails(int trainerId);
         bool CreateTrainer(CreateTrainerViewModel createdTrainer);
-        UpdateTrainerViewModel? GetTrainerToUpdate(int trainerId);
-        bool UpdateTrainer(int trainerId, UpdateTrainerViewModel updatedTrainer);
-        bool DeleteTrainer(int trainerId);
-
+        TrainerViewModel? GetTrainerDetails(int trainerId);
+        TrainerToUpdateViewModel? GetTrainerToUpdate(int trainerId);
+        bool UpdateTrainerDetails(TrainerToUpdateViewModel updatedTrainer, int trainerId);
+        bool RemoveTrainer(int trainerId);
     }
 }

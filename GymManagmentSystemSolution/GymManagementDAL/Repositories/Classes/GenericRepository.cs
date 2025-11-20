@@ -18,8 +18,8 @@ namespace GymManagementDAL.Repositories.Classes
         public void Delete(TEntity entity) => _dbContext.Remove(entity); 
         public IEnumerable<TEntity> GetAll(Func<TEntity, bool>? condition = null)
         {
-            if(condition is null)
-                return _dbContext.Set<TEntity>().AsNoTracking().ToList();
+            if(condition is null) 
+                return _dbContext.Set<TEntity>().AsNoTracking().ToList(); // AsNoTracking Make it faster because the tracker doesn't track it
             else
                 return _dbContext.Set<TEntity>().AsNoTracking().Where(condition).ToList();
         }

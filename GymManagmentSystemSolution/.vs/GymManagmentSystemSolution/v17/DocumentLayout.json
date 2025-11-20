@@ -3,28 +3,44 @@
   "WorkspaceRootPath": "E:\\DotnetProjecs\\GymSystemMVC\\GymManagmentSystemSolution\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{321286AA-DC89-489D-99B7-E9AC9A714E55}|GymManagmentPL\\GymManagementPL.csproj|e:\\dotnetprojecs\\gymsystemmvc\\gymmanagmentsystemsolution\\gymmanagmentpl\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{321286AA-DC89-489D-99B7-E9AC9A714E55}|GymManagmentPL\\GymManagementPL.csproj|solutionrelative:gymmanagmentpl\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{D9F9924B-A355-4FB7-8380-77B48E26D7D2}|GymManagementBLL\\GymManagementBLL.csproj|e:\\dotnetprojecs\\gymsystemmvc\\gymmanagmentsystemsolution\\gymmanagementbll\\mappingprofiles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9F9924B-A355-4FB7-8380-77B48E26D7D2}|GymManagementBLL\\GymManagementBLL.csproj|solutionrelative:gymmanagementbll\\mappingprofiles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\DotnetProjecs\\GymSystemMVC\\GymManagmentSystemSolution\\GymManagementDAL\\Data\\Migrations\\20251027184326_UpdatePhoneConstrain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:GymManagementDAL\\Data\\Migrations\\20251027184326_UpdatePhoneConstrain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{D9F9924B-A355-4FB7-8380-77B48E26D7D2}|GymManagementBLL\\GymManagementBLL.csproj|e:\\dotnetprojecs\\gymsystemmvc\\gymmanagmentsystemsolution\\gymmanagementbll\\services\\classes\\trainerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9F9924B-A355-4FB7-8380-77B48E26D7D2}|GymManagementBLL\\GymManagementBLL.csproj|solutionrelative:gymmanagementbll\\services\\classes\\trainerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{921691AB-927A-476B-BD8A-A5E038ED25B7}|GymManagementDAL\\GymManagementDAL.csproj|e:\\dotnetprojecs\\gymsystemmvc\\gymmanagmentsystemsolution\\gymmanagementdal\\data\\configurations\\gymuserconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{921691AB-927A-476B-BD8A-A5E038ED25B7}|GymManagementDAL\\GymManagementDAL.csproj|solutionrelative:gymmanagementdal\\data\\configurations\\gymuserconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{321286AA-DC89-489D-99B7-E9AC9A714E55}|GymManagmentPL\\GymManagementPL.csproj|e:\\dotnetprojecs\\gymsystemmvc\\gymmanagmentsystemsolution\\gymmanagmentpl\\controllers\\trainercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{321286AA-DC89-489D-99B7-E9AC9A714E55}|GymManagmentPL\\GymManagementPL.csproj|solutionrelative:gymmanagmentpl\\controllers\\trainercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{321286AA-DC89-489D-99B7-E9AC9A714E55}|GymManagmentPL\\GymManagementPL.csproj|e:\\dotnetprojecs\\gymsystemmvc\\gymmanagmentsystemsolution\\gymmanagmentpl\\views\\trainer\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{321286AA-DC89-489D-99B7-E9AC9A714E55}|GymManagmentPL\\GymManagementPL.csproj|solutionrelative:gymmanagmentpl\\views\\trainer\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{321286AA-DC89-489D-99B7-E9AC9A714E55}|GymManagmentPL\\GymManagementPL.csproj|e:\\dotnetprojecs\\gymsystemmvc\\gymmanagmentsystemsolution\\gymmanagmentpl\\controllers\\membercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{321286AA-DC89-489D-99B7-E9AC9A714E55}|GymManagmentPL\\GymManagementPL.csproj|solutionrelative:gymmanagmentpl\\controllers\\membercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{321286AA-DC89-489D-99B7-E9AC9A714E55}|GymManagmentPL\\GymManagementPL.csproj|e:\\dotnetprojecs\\gymsystemmvc\\gymmanagmentsystemsolution\\gymmanagmentpl\\views\\member\\memberedit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{321286AA-DC89-489D-99B7-E9AC9A714E55}|GymManagmentPL\\GymManagementPL.csproj|solutionrelative:gymmanagmentpl\\views\\member\\memberedit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{321286AA-DC89-489D-99B7-E9AC9A714E55}|GymManagmentPL\\GymManagementPL.csproj|e:\\dotnetprojecs\\gymsystemmvc\\gymmanagmentsystemsolution\\gymmanagmentpl\\views\\trainer\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{321286AA-DC89-489D-99B7-E9AC9A714E55}|GymManagmentPL\\GymManagementPL.csproj|solutionrelative:gymmanagmentpl\\views\\trainer\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{321286AA-DC89-489D-99B7-E9AC9A714E55}|GymManagmentPL\\GymManagementPL.csproj|e:\\dotnetprojecs\\gymsystemmvc\\gymmanagmentsystemsolution\\gymmanagmentpl\\controllers\\homecontroller1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{321286AA-DC89-489D-99B7-E9AC9A714E55}|GymManagmentPL\\GymManagementPL.csproj|solutionrelative:gymmanagmentpl\\controllers\\homecontroller1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{321286AA-DC89-489D-99B7-E9AC9A714E55}|GymManagmentPL\\GymManagementPL.csproj|e:\\dotnetprojecs\\gymsystemmvc\\gymmanagmentsystemsolution\\gymmanagmentpl\\views\\trainer\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{321286AA-DC89-489D-99B7-E9AC9A714E55}|GymManagmentPL\\GymManagementPL.csproj|solutionrelative:gymmanagmentpl\\views\\trainer\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{321286AA-DC89-489D-99B7-E9AC9A714E55}|GymManagmentPL\\GymManagementPL.csproj|e:\\dotnetprojecs\\gymsystemmvc\\gymmanagmentsystemsolution\\gymmanagmentpl\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{321286AA-DC89-489D-99B7-E9AC9A714E55}|GymManagmentPL\\GymManagementPL.csproj|solutionrelative:gymmanagmentpl\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{321286AA-DC89-489D-99B7-E9AC9A714E55}|GymManagmentPL\\GymManagementPL.csproj|e:\\dotnetprojecs\\gymsystemmvc\\gymmanagmentsystemsolution\\gymmanagmentpl\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{321286AA-DC89-489D-99B7-E9AC9A714E55}|GymManagmentPL\\GymManagementPL.csproj|solutionrelative:gymmanagmentpl\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{321286AA-DC89-489D-99B7-E9AC9A714E55}|GymManagmentPL\\GymManagementPL.csproj|e:\\dotnetprojecs\\gymsystemmvc\\gymmanagmentsystemsolution\\gymmanagmentpl\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{321286AA-DC89-489D-99B7-E9AC9A714E55}|GymManagmentPL\\GymManagementPL.csproj|solutionrelative:gymmanagmentpl\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -34,84 +50,136 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "20251027184326_UpdatePhoneConstrain.cs",
-              "DocumentMoniker": "E:\\DotnetProjecs\\GymSystemMVC\\GymManagmentSystemSolution\\GymManagementDAL\\Data\\Migrations\\20251027184326_UpdatePhoneConstrain.cs",
-              "RelativeDocumentMoniker": "GymManagementDAL\\Data\\Migrations\\20251027184326_UpdatePhoneConstrain.cs",
-              "ToolTip": "E:\\DotnetProjecs\\GymSystemMVC\\GymManagmentSystemSolution\\GymManagementDAL\\Data\\Migrations\\20251027184326_UpdatePhoneConstrain.cs",
-              "RelativeToolTip": "GymManagementDAL\\Data\\Migrations\\20251027184326_UpdatePhoneConstrain.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-27T18:43:26.476Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "GymUserConfiguration.cs",
-              "DocumentMoniker": "E:\\DotnetProjecs\\GymSystemMVC\\GymManagmentSystemSolution\\GymManagementDAL\\Data\\Configurations\\GymUserConfiguration.cs",
-              "RelativeDocumentMoniker": "GymManagementDAL\\Data\\Configurations\\GymUserConfiguration.cs",
-              "ToolTip": "E:\\DotnetProjecs\\GymSystemMVC\\GymManagmentSystemSolution\\GymManagementDAL\\Data\\Configurations\\GymUserConfiguration.cs",
-              "RelativeToolTip": "GymManagementDAL\\Data\\Configurations\\GymUserConfiguration.cs",
-              "ViewState": "AgIAAAsAAAAAAAAAAAAYwBkAAABQAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-27T18:02:01.427Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "_ViewImports.cshtml",
-              "DocumentMoniker": "E:\\DotnetProjecs\\GymSystemMVC\\GymManagmentSystemSolution\\GymManagmentPL\\Views\\_ViewImports.cshtml",
-              "RelativeDocumentMoniker": "GymManagmentPL\\Views\\_ViewImports.cshtml",
-              "ToolTip": "E:\\DotnetProjecs\\GymSystemMVC\\GymManagmentSystemSolution\\GymManagmentPL\\Views\\_ViewImports.cshtml",
-              "RelativeToolTip": "GymManagmentPL\\Views\\_ViewImports.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAA8AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-27T17:17:22.755Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "E:\\DotnetProjecs\\GymSystemMVC\\GymManagmentSystemSolution\\GymManagmentPL\\Views\\Home\\Index.cshtml",
-              "RelativeDocumentMoniker": "GymManagmentPL\\Views\\Home\\Index.cshtml",
-              "ToolTip": "E:\\DotnetProjecs\\GymSystemMVC\\GymManagmentSystemSolution\\GymManagmentPL\\Views\\Home\\Index.cshtml",
-              "RelativeToolTip": "GymManagmentPL\\Views\\Home\\Index.cshtml",
-              "ViewState": "AgIAANIBAAAAAAAAAAAAAIEAAABqAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-27T17:15:58.688Z",
+              "Title": "MappingProfiles.cs",
+              "DocumentMoniker": "E:\\DotnetProjecs\\GymSystemMVC\\GymManagmentSystemSolution\\GymManagementBLL\\MappingProfiles.cs",
+              "RelativeDocumentMoniker": "GymManagementBLL\\MappingProfiles.cs",
+              "ToolTip": "E:\\DotnetProjecs\\GymSystemMVC\\GymManagmentSystemSolution\\GymManagementBLL\\MappingProfiles.cs",
+              "RelativeToolTip": "GymManagementBLL\\MappingProfiles.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAgwFsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T02:45:00.577Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TrainerService.cs",
+              "DocumentMoniker": "E:\\DotnetProjecs\\GymSystemMVC\\GymManagmentSystemSolution\\GymManagementBLL\\Services\\Classes\\TrainerService.cs",
+              "RelativeDocumentMoniker": "GymManagementBLL\\Services\\Classes\\TrainerService.cs",
+              "ToolTip": "E:\\DotnetProjecs\\GymSystemMVC\\GymManagmentSystemSolution\\GymManagementBLL\\Services\\Classes\\TrainerService.cs",
+              "RelativeToolTip": "GymManagementBLL\\Services\\Classes\\TrainerService.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAwwBIAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T02:44:47.267Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "Program.cs",
-              "DocumentMoniker": "E:\\DotnetProjecs\\GymSystemMVC\\GymManagmentSystemSolution\\GymManagmentPL\\Program.cs",
-              "RelativeDocumentMoniker": "GymManagmentPL\\Program.cs",
-              "ToolTip": "E:\\DotnetProjecs\\GymSystemMVC\\GymManagmentSystemSolution\\GymManagmentPL\\Program.cs",
-              "RelativeToolTip": "GymManagmentPL\\Program.cs",
-              "ViewState": "AgIAAA8AAAAAAAAAAAAQwCgAAABKAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-27T17:12:02.126Z",
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "E:\\DotnetProjecs\\GymSystemMVC\\GymManagmentSystemSolution\\GymManagmentPL\\Views\\Trainer\\Details.cshtml",
+              "RelativeDocumentMoniker": "GymManagmentPL\\Views\\Trainer\\Details.cshtml",
+              "ToolTip": "E:\\DotnetProjecs\\GymSystemMVC\\GymManagmentSystemSolution\\GymManagmentPL\\Views\\Trainer\\Details.cshtml",
+              "RelativeToolTip": "GymManagmentPL\\Views\\Trainer\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-20T02:40:42.384Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 5,
-              "Title": "HomeController.cs",
-              "DocumentMoniker": "E:\\DotnetProjecs\\GymSystemMVC\\GymManagmentSystemSolution\\GymManagmentPL\\Controllers\\HomeController.cs",
-              "RelativeDocumentMoniker": "GymManagmentPL\\Controllers\\HomeController.cs",
-              "ToolTip": "E:\\DotnetProjecs\\GymSystemMVC\\GymManagmentSystemSolution\\GymManagmentPL\\Controllers\\HomeController.cs",
-              "RelativeToolTip": "GymManagmentPL\\Controllers\\HomeController.cs",
-              "ViewState": "AgIAAAUAAAAAAAAAAAAxwBoAAAAgAAAAAAAAAA==",
+              "Title": "MemberEdit.cshtml",
+              "DocumentMoniker": "E:\\DotnetProjecs\\GymSystemMVC\\GymManagmentSystemSolution\\GymManagmentPL\\Views\\Member\\MemberEdit.cshtml",
+              "RelativeDocumentMoniker": "GymManagmentPL\\Views\\Member\\MemberEdit.cshtml",
+              "ToolTip": "E:\\DotnetProjecs\\GymSystemMVC\\GymManagmentSystemSolution\\GymManagmentPL\\Views\\Member\\MemberEdit.cshtml",
+              "RelativeToolTip": "GymManagmentPL\\Views\\Member\\MemberEdit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-20T02:36:57.309Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "E:\\DotnetProjecs\\GymSystemMVC\\GymManagmentSystemSolution\\GymManagmentPL\\Views\\Trainer\\Edit.cshtml",
+              "RelativeDocumentMoniker": "GymManagmentPL\\Views\\Trainer\\Edit.cshtml",
+              "ToolTip": "E:\\DotnetProjecs\\GymSystemMVC\\GymManagmentSystemSolution\\GymManagmentPL\\Views\\Trainer\\Edit.cshtml",
+              "RelativeToolTip": "GymManagmentPL\\Views\\Trainer\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-20T02:26:52.099Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\DotnetProjecs\\GymSystemMVC\\GymManagmentSystemSolution\\GymManagmentPL\\Views\\Trainer\\Index.cshtml",
+              "RelativeDocumentMoniker": "GymManagmentPL\\Views\\Trainer\\Index.cshtml",
+              "ToolTip": "E:\\DotnetProjecs\\GymSystemMVC\\GymManagmentSystemSolution\\GymManagmentPL\\Views\\Trainer\\Index.cshtml",
+              "RelativeToolTip": "GymManagmentPL\\Views\\Trainer\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-20T02:03:45.616Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "HomeController1.cs",
+              "DocumentMoniker": "E:\\DotnetProjecs\\GymSystemMVC\\GymManagmentSystemSolution\\GymManagmentPL\\Controllers\\HomeController1.cs",
+              "RelativeDocumentMoniker": "GymManagmentPL\\Controllers\\HomeController1.cs",
+              "ToolTip": "E:\\DotnetProjecs\\GymSystemMVC\\GymManagmentSystemSolution\\GymManagmentPL\\Controllers\\HomeController1.cs",
+              "RelativeToolTip": "GymManagmentPL\\Controllers\\HomeController1.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-27T17:09:57.83Z",
+              "WhenOpened": "2025-11-20T02:03:19.142Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\DotnetProjecs\\GymSystemMVC\\GymManagmentSystemSolution\\GymManagmentPL\\Program.cs",
+              "RelativeDocumentMoniker": "GymManagmentPL\\Program.cs",
+              "ToolTip": "E:\\DotnetProjecs\\GymSystemMVC\\GymManagmentSystemSolution\\GymManagmentPL\\Program.cs",
+              "RelativeToolTip": "GymManagmentPL\\Program.cs",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAQwFIAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T02:00:59.987Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MemberController.cs",
+              "DocumentMoniker": "E:\\DotnetProjecs\\GymSystemMVC\\GymManagmentSystemSolution\\GymManagmentPL\\Controllers\\MemberController.cs",
+              "RelativeDocumentMoniker": "GymManagmentPL\\Controllers\\MemberController.cs",
+              "ToolTip": "E:\\DotnetProjecs\\GymSystemMVC\\GymManagmentSystemSolution\\GymManagmentPL\\Controllers\\MemberController.cs",
+              "RelativeToolTip": "GymManagmentPL\\Controllers\\MemberController.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAkwCgAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T01:56:56.796Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TrainerController.cs",
+              "DocumentMoniker": "E:\\DotnetProjecs\\GymSystemMVC\\GymManagmentSystemSolution\\GymManagmentPL\\Controllers\\TrainerController.cs",
+              "RelativeDocumentMoniker": "GymManagmentPL\\Controllers\\TrainerController.cs",
+              "ToolTip": "E:\\DotnetProjecs\\GymSystemMVC\\GymManagmentSystemSolution\\GymManagmentPL\\Controllers\\TrainerController.cs",
+              "RelativeToolTip": "GymManagmentPL\\Controllers\\TrainerController.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAwwBwAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T01:56:37.859Z",
               "EditorCaption": ""
             }
           ]

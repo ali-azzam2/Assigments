@@ -5,6 +5,8 @@ using GymManagementDAL.Data.Contexts;
 using GymManagementDAL.Data.DataSeed;
 using GymManagementDAL.Repositories.Classes;
 using GymManagementDAL.Repositories.Interfaces;
+using GymManagementSystemBLL.Services.Classes;
+using GymManagementSystemBLL.Services.Interfaces;
 using Microsoft.EntityFrameworkCore;
 
 namespace GymManagementPL
@@ -39,6 +41,8 @@ namespace GymManagementPL
             builder.Services.AddScoped<IUnitOfWork, UnitOfWork>();
             builder.Services.AddAutoMapper(A => A.AddProfile(new MappingProfiles()));
             builder.Services.AddScoped<IAnalyticsService, AnalyticsService>();
+            builder.Services.AddScoped<IMemberService, MemberService>();
+            builder.Services.AddScoped<ITrainerService, TrainerService>();
 
             var app = builder.Build();
 
@@ -72,15 +76,15 @@ namespace GymManagementPL
 
             app.MapStaticAssets();
 
-            app.MapControllerRoute(
-                name: "Trainers", // It can use in RedirectToRoute in action -> redirect RedirectToAcgion("Trainers") or RedirectToAcgion("Trainers", new {action "GetTrainers"})
-                pattern: "coach/{action}", // if we type coach it will go to defaults
-                defaults: new { controller = "Trainer", action = "Index" }
-                );
+            //app.MapControllerRoute(
+            //    name: "Trainers", // It can use in RedirectToRoute in action -> redirect RedirectToRoute("Trainers") or RedirectToRoute("Trainers", new {action "GetTrainers"})
+            //    pattern: "coach/{action}", // if we type coach it will go through this route
+            //    defaults: new { controller = "Trainer", action = "Index" }
+            //    );
 
             app.MapControllerRoute(
-                name: "default",
-                pattern: "{controller=Home}/{action=Index}/{id?}") // can add constrain id:int?
+                name: "default", // if he didn't find any route it will go to default
+                pattern: "{controller=Home}/{action=Index}/{id?}") // can add constrain id:int?, name:maxLenght(10)? // if he was bigger than 10 it will not be a valid route
                 .WithStaticAssets();
 
             app.Run();

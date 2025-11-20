@@ -1,134 +1,103 @@
-﻿using GymManagementBLL.Services.Interfaces;
+﻿using AutoMapper;
 using GymManagementBLL.ViewModels.TrainerViewModels;
 using GymManagementDAL.Entities;
-using GymManagementDAL.Entities.Enums;
-using GymManagementDAL.Repositories.Classes;
-using Microsoft.IdentityModel.Tokens;
+using GymManagementDAL.Repositories.Interfaces;
+using GymManagementSystemBLL.Services.Interfaces;
 
-namespace GymManagementBLL.Services.Classes
+namespace GymManagementSystemBLL.Services.Classes
 {
-    internal class TrainerService : ITrainerService
+    public class TrainerService : ITrainerService
     {
-        private readonly UnitOfWork _unitOfWork;
+        private readonly IUnitOfWork _unitOfWork;
+        private readonly IMapper _mapper;
 
-        public TrainerService(UnitOfWork unitOfWork)
+        public TrainerService(IUnitOfWork unitOfWork, IMapper mapper)
         {
             _unitOfWork = unitOfWork;
+            _mapper = mapper;
         }
-
         public bool CreateTrainer(CreateTrainerViewModel createdTrainer)
         {
             try
             {
-                if(IsEmailExist(createdTrainer.Email) || IsPhoneExist(createdTrainer.Phone)) return false;
-                var trainer = new Trainer
-                {
-                    Email = createdTrainer.Email,
-                    Phone = createdTrainer.Phone,
-                    Address = new Address
-                    {
-                        BuildingNumber = createdTrainer.BuildingNumber,
-                        Street = createdTrainer.Street,
-                        City = createdTrainer.City,
-                    },
-                    CreatedAt = DateTime.Now,
-                    DateOfBirth = createdTrainer.DateOfBirth,
-                    Gender = createdTrainer.Gender,
-                    Name = createdTrainer.Name,
-                    Specialities = createdTrainer.Specialities,
-                    UpdatedAt = DateTime.Now,
-                };
+                if (IsEmailExists(createdTrainer.Email, 0) || IsPhoneExists(createdTrainer.Phone, 0)) return false;
+
+                var trainer = _mapper.Map<Trainer>(createdTrainer);
                 _unitOfWork.GetRepository<Trainer>().Add(trainer);
                 return _unitOfWork.SaveChanges() > 0;
-
             }
-            catch
+            catch (Exception)
             {
                 return false;
             }
-            
-        }
-
-        public bool DeleteTrainer(int trainerId)
-        {
-            var trainer = _unitOfWork.GetRepository<Trainer>().GetById(trainerId);
-            if (trainer is null) return false;
-
-            var hasActiveSessions = _unitOfWork.GetRepository<Session>().GetAll(S => S.TrainerId == trainerId && S.EndDate > DateTime.Now).Any();
-            if (hasActiveSessions) return false;
-
-            _unitOfWork.GetRepository<Trainer>().Delete(trainer);
-            return _unitOfWork.SaveChanges() > 0;
         }
 
         public IEnumerable<TrainerViewModel> GetAllTrainers()
         {
             var Trainers = _unitOfWork.GetRepository<Trainer>().GetAll();
-            if (!Trainers.Any()) return [];
+            if (Trainers is null || !Trainers.Any()) return [];
 
-            return Trainers.Select(T => new TrainerViewModel
-            {
-                 Id = T.Id,
-                 Name = T.Name,
-                 Email = T.Email,
-                 Phone = T.Phone,
-                 Specialities = T.Specialities.ToString(),
-            });
+            var TrainersViewModels = _mapper.Map<IEnumerable<TrainerViewModel>>(Trainers);
+            return TrainersViewModels;
         }
 
         public TrainerViewModel? GetTrainerDetails(int trainerId)
         {
             var trainer = _unitOfWork.GetRepository<Trainer>().GetById(trainerId);
-            if(trainer is null) return null;
+            if (trainer is null) return null;
 
-            return new TrainerViewModel
-            {
-                //Id = trainer.Id,
-                Name = trainer.Name,
-                Email = trainer.Email,
-                Phone = trainer.Phone,
-                Specialities = trainer.Specialities.ToString(),
-                // Address = $"{trainer.Address.BuildingNumber} - {trainer.Address.Street} - {trainer.Address.City}"
-            };
+            return _mapper.Map<TrainerViewModel>(trainer);
         }
-
-        public UpdateTrainerViewModel? GetTrainerToUpdate(int trainerId)
+        public TrainerToUpdateViewModel? GetTrainerToUpdate(int trainerId)
         {
             var trainer = _unitOfWork.GetRepository<Trainer>().GetById(trainerId);
             if (trainer is null) return null;
 
-            return new UpdateTrainerViewModel
-            {
-                Name = trainer.Name, // For Display
-                Email = trainer.Email,
-                Phone = trainer.Phone,
-                BuildingNumber = trainer.Address.BuildingNumber,
-                Specialities = trainer.Specialities,
-                City = trainer.Address.City,
-                Street = trainer.Address.Street,
-            };
+            return _mapper.Map<TrainerToUpdateViewModel>(trainer);
+        }
+        public bool RemoveTrainer(int trainerId)
+        {
+            var Repo = _unitOfWork.GetRepository<Trainer>();
+            var trainer = Repo.GetById(trainerId);
+            if (trainer is null || HasActiveSessions(trainerId)) return false;
+            Repo.Delete(trainer);
+            return _unitOfWork.SaveChanges() > 0;
         }
 
-        public bool UpdateTrainer(int trainerId, UpdateTrainerViewModel updatedTrainer)
+        public bool UpdateTrainerDetails(TrainerToUpdateViewModel updatedTrainer, int trainerId)
         {
-            var trainer = _unitOfWork.GetRepository<Trainer>().GetById(trainerId);
-            if (trainer is null || IsEmailExist(trainer.Email) || IsPhoneExist(trainer.Phone)) return false;
+            var Repo = _unitOfWork.GetRepository<Trainer>();
+            var trainer = Repo.GetById(trainerId);
 
-            trainer.Email = updatedTrainer.Email;
-            trainer.Phone = updatedTrainer.Phone;
-            trainer.Address.BuildingNumber = updatedTrainer.BuildingNumber;
-            trainer.Address.Street = updatedTrainer.Street;
-            trainer.Address.City = updatedTrainer.City;
-            trainer.Specialities = updatedTrainer.Specialities;
-            trainer.UpdatedAt = DateTime.Now;
+            if (trainer is null || IsEmailExists(updatedTrainer.Email, trainerId) || IsPhoneExists(updatedTrainer.Phone, trainerId)) return false;
 
-            _unitOfWork.GetRepository<Trainer>().Update(trainer);
+            _mapper.Map(updatedTrainer, trainer);
+            Repo.Update(trainer);
             return _unitOfWork.SaveChanges() > 0;
         }
 
         #region Helper Methods
-        private bool IsEmailExist(string email) => _unitOfWork.GetRepository<Trainer>().GetAll(M => M.Email == email).Any();
-        private bool IsPhoneExist(string phone) => _unitOfWork.GetRepository<Trainer>().GetAll(M => M.Phone == phone).Any();
+
+        private bool IsEmailExists(string email, int id)
+        {
+            var existing = _unitOfWork.GetRepository<Member>().GetAll(
+                m => m.Email == email && m.Id != id).Any();
+            return existing;
+        }
+
+        private bool IsPhoneExists(string phone, int id)
+        {
+            var existing = _unitOfWork.GetRepository<Member>().GetAll(
+                m => m.Phone == phone && m.Id != id).Any();
+            return existing;
+        }
+
+        private bool HasActiveSessions(int Id)
+        {
+            var activeSessions = _unitOfWork.GetRepository<Session>().GetAll(
+               s => s.TrainerId == Id && s.StartDate > DateTime.Now).Any();
+            return activeSessions;
+        }
         #endregion
     }
 }

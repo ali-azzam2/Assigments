@@ -309,7 +309,7 @@ namespace GymManagementDAL.Data.Migrations
                         .HasMaxLength(11)
                         .HasColumnType("varchar");
 
-                    b.Property<int>("Specialities")
+                    b.Property<int>("Specialties")
                         .HasColumnType("int");
 
                     b.Property<DateTime?>("UpdatedAt")
