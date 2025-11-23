@@ -1,5 +1,6 @@
 ﻿using AutoMapper;
 using GymManagementBLL.Services.Interfaces;
+using GymManagementBLL.ViewModels.SessionViewModels;
 using GymManagementDAL.Entities;
 using GymManagementDAL.Repositories.Interfaces;
 using GymManagementSystemBLL.ViewModels.SessionViewModels;
@@ -105,6 +106,17 @@ namespace GymManagementBLL.Services.Classes
                 return false;
             }
         }
+        public IEnumerable<TrainerSelectViewModel> GetTrainersForDropDown()
+        {
+            var Trainers = _unitOfWork.GetRepository<Trainer>().GetAll();
+            return _mapper.Map<IEnumerable<TrainerSelectViewModel>>(Trainers);
+        }
+
+        public IEnumerable<CategorySelectViewModel> GetCategoriesForDropDown()
+        {
+            var Categories = _unitOfWork.GetRepository<Category>().GetAll();
+            return _mapper.Map<IEnumerable<CategorySelectViewModel>>(Categories);
+        }
 
         #region Helper Methods
         private bool IsSessionAvailableForUpdating(Session? session)
@@ -134,7 +146,9 @@ namespace GymManagementBLL.Services.Classes
 
         private bool IsValidDate(DateTime startDate, DateTime endDate) =>  startDate < endDate;
 
-        
+     
+
+
 
 
 

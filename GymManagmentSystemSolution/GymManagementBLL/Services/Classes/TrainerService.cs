@@ -1,10 +1,10 @@
 ﻿using AutoMapper;
+using GymManagementBLL.Services.Interfaces;
 using GymManagementBLL.ViewModels.TrainerViewModels;
 using GymManagementDAL.Entities;
 using GymManagementDAL.Repositories.Interfaces;
-using GymManagementSystemBLL.Services.Interfaces;
 
-namespace GymManagementSystemBLL.Services.Classes
+namespace GymManagementBLL.Services.Classes
 {
     public class TrainerService : ITrainerService
     {

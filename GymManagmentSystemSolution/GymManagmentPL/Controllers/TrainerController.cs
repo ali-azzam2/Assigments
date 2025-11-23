@@ -1,6 +1,5 @@
-﻿using GymManagementBLL.ViewModels.MemberViewModels;
+﻿using GymManagementBLL.Services.Interfaces;
 using GymManagementBLL.ViewModels.TrainerViewModels;
-using GymManagementSystemBLL.Services.Interfaces;
 using Microsoft.AspNetCore.Mvc;
 
 namespace GymManagementPL.Controllers

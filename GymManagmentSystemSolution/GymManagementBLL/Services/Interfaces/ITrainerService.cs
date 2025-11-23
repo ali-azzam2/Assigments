@@ -1,6 +1,6 @@
 ﻿using GymManagementBLL.ViewModels.TrainerViewModels;
 
-namespace GymManagementSystemBLL.Services.Interfaces
+namespace GymManagementBLL.Services.Interfaces
 {
     public interface ITrainerService
     {

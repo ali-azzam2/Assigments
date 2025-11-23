@@ -8,7 +8,7 @@ using Microsoft.IdentityModel.Tokens;
 
 namespace GymManagementBLL.Services.Classes
 {
-    internal class PlanService : IPlanService
+    public class PlanService : IPlanService
     {
         private readonly IUnitOfWork _unitOfWork;
         private readonly IMapper _mapper;
@@ -39,7 +39,7 @@ namespace GymManagementBLL.Services.Classes
         public UpdatePlanViewModel? GetPlanToUpdate(int planId)
         {
             var plan = _unitOfWork.GetRepository<Plan>().GetById(planId);
-            if (plan is null || !plan.isActive || HasActiveMemberShips(planId)) return null;
+            if (plan is null || HasActiveMemberShips(planId)) return null;
 
             return _mapper.Map<UpdatePlanViewModel>(plan);
         }
@@ -48,7 +48,7 @@ namespace GymManagementBLL.Services.Classes
         {
             var planRepository = _unitOfWork.GetRepository<Plan>();
             var plan = planRepository.GetById(planId);
-            if (plan is null || HasActiveMemberShips(planId)) return false;
+            if (plan is null || HasActiveMemberShips(planId) || plan.isActive) return false;
 
             try
             {
