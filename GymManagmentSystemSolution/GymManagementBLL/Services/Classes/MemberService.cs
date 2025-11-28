@@ -1,4 +1,5 @@
 ﻿using AutoMapper;
+using GymManagementBLL.Services.AttachmentService;
 using GymManagementBLL.Services.Interfaces;
 using GymManagementBLL.ViewModels.MemberViewModels;
 using GymManagementDAL.Entities;
@@ -11,11 +12,13 @@ namespace GymManagementBLL.Services.Classes
     {
         private readonly IUnitOfWork _unitOfWork;
         private readonly IMapper _mapper;
+        private readonly IAttachmentService _attachmentService;
 
-        public MemberService(IUnitOfWork unitOfWork, IMapper mapper)
+        public MemberService(IUnitOfWork unitOfWork, IMapper mapper, IAttachmentService attachmentService)
         {
             _unitOfWork = unitOfWork;
             _mapper = mapper;
+            _attachmentService = attachmentService;
         }
 
         public bool CreateMember(CreateMemberViewModel createdMember) // Check the Buisness rules
@@ -27,11 +30,19 @@ namespace GymManagementBLL.Services.Classes
                 // if one of them already exist return false
                 if (IsEmailExist(createdMember.Email, 0) || IsPhoneExist(createdMember.Phone, 0)) return false;
 
+                var PhotoName = _attachmentService.Upload("members", createdMember.PhotoFile);
+                if (string.IsNullOrEmpty(PhotoName)) return false;
+
                 // else add and return true if added
                 var member = _mapper.Map<Member>(createdMember);
+                member.Photo = PhotoName;
 
                 _unitOfWork.GetRepository<Member>().Add(member);
-                return _unitOfWork.SaveChanges() > 0;
+                var isCreated = _unitOfWork.SaveChanges() > 0;
+                if (!isCreated)
+                    _attachmentService.Delete(PhotoName, "members");
+                
+                return isCreated;
             }
             catch  /////////////////////////////////
             {
@@ -43,13 +54,13 @@ namespace GymManagementBLL.Services.Classes
         {
             var memberRepository = _unitOfWork.GetRepository<Member>();
             var member = memberRepository.GetById(memberId);
-            if(member is  null) return false;   
+            if (member is null) return false;
 
             var SessionsIds = _unitOfWork.GetRepository<MemberSession>().GetAll(MS => MS.MemberId == memberId).Select(MS => MS.SessionId);
             var hasActiveSessions = _unitOfWork.SessionRepository.GetAll(
                 S => SessionsIds.Contains(S.Id) && S.StartDate > DateTime.Now
                 ).Any();
-            if(hasActiveSessions) return false;
+            if (hasActiveSessions) return false;
 
             var memberShipRepository = _unitOfWork.GetRepository<MemberShip>();
             var MemberShips = memberShipRepository.GetAll(MS => MS.MemberId == memberId);
@@ -60,7 +71,11 @@ namespace GymManagementBLL.Services.Classes
                     memberShipRepository.Delete(membership);
                 }
                 memberRepository.Delete(member);
-                return _unitOfWork.SaveChanges() > 0;
+                var isDeleted = _unitOfWork.SaveChanges() > 0;
+                if (isDeleted)
+                    _attachmentService.Delete(member.Photo, "members");
+
+                return isDeleted;
             }
             catch
             {
@@ -73,14 +88,14 @@ namespace GymManagementBLL.Services.Classes
             var Members = _unitOfWork.GetRepository<Member>().GetAll();
             if (!Members.Any()) return [];
 
-            var MembersViewModels =  _mapper.Map<IEnumerable<MemberViewModel>>(Members);
+            var MembersViewModels = _mapper.Map<IEnumerable<MemberViewModel>>(Members);
             return MembersViewModels;
         }
 
         public HealthRecordViewModel? GetHealthRecordViewModel(int memberId)
         {
             var healthRecord = _unitOfWork.GetRepository<HealthRecord>().GetById(memberId);
-            if(healthRecord is  null) return null;
+            if (healthRecord is null) return null;
 
             return _mapper.Map<HealthRecordViewModel>(healthRecord);
         }
@@ -96,7 +111,7 @@ namespace GymManagementBLL.Services.Classes
             var activeMemberShip = _unitOfWork.GetRepository<MemberShip>().GetAll(MS => MS.MemberId == memberId && MS.Status == "Active")
                                                         .FirstOrDefault();
 
-            if(activeMemberShip is not null)
+            if (activeMemberShip is not null)
             {
 
                 viewModel.MemberShipStardDate = activeMemberShip.CreatedAt.ToShortDateString();

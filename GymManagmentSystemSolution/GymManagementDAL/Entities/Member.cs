@@ -4,7 +4,7 @@
     {
         // JoinDate == CreatedAt Of BaseEntity
 
-        public string? Photo {  get; set; }
+        public string Photo { get; set; } = null!;
 
         #region Relations
 

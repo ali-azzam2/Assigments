@@ -1,10 +1,13 @@
 using GymManagementBLL;
+using GymManagementBLL.Services.AttachmentService;
 using GymManagementBLL.Services.Classes;
 using GymManagementBLL.Services.Interfaces;
 using GymManagementDAL.Data.Contexts;
 using GymManagementDAL.Data.DataSeed;
+using GymManagementDAL.Entities;
 using GymManagementDAL.Repositories.Classes;
 using GymManagementDAL.Repositories.Interfaces;
+using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
 
 namespace GymManagementPL
@@ -35,14 +38,40 @@ namespace GymManagementPL
             //builder.Services.AddScoped<IPlanRepository, PlanRepository>(); // use generive of AddScoped because the Plan is not generic 
             #endregion
 
+            // Add Auto Mapper
+            builder.Services.AddAutoMapper(A => A.AddProfile(new MappingProfiles()));
+
             builder.Services.AddScoped<ISessionRepository,SessionRepository>();
             builder.Services.AddScoped<IUnitOfWork, UnitOfWork>();
-            builder.Services.AddAutoMapper(A => A.AddProfile(new MappingProfiles()));
             builder.Services.AddScoped<IAnalyticsService, AnalyticsService>();
             builder.Services.AddScoped<IMemberService, MemberService>();
             builder.Services.AddScoped<ITrainerService, TrainerService>();
             builder.Services.AddScoped<IPlanService, PlanService>();
             builder.Services.AddScoped<ISessionService, SessionService>();
+            builder.Services.AddScoped<IAccountService,  AccountService>(); 
+            builder.Services.AddScoped<IAttachmentService>(provider => // For upload and delete files
+            {
+                var env = provider.GetRequiredService<IWebHostEnvironment>();
+                return new AttachmentService(env.WebRootPath);
+            });
+
+            builder.Services.AddIdentity<ApplicationUser, IdentityRole>(config =>
+            {
+                // the default :
+                //config.Password.RequiredLength = 6; // Minimum Lenght
+                //config.Password.RequireUppercase = true;
+                //config.Password.RequireLowercase = true;
+
+                config.User.RequireUniqueEmail = true;  
+            }) // Register all services that needs -> cookies users passwords sign in, out, tokens
+                            .AddEntityFrameworkStores<GymDbContext>(); // 
+
+            builder.Services.ConfigureApplicationCookie(options =>
+            {
+                //options.LoginPath = "/Account/Login";// default // if the user not authenticated
+                //options.AccessDeniedPath = "/Account/AccessDenied"; // default // if the user not authorized
+            });
+
 
             var app = builder.Build();
 
@@ -55,6 +84,10 @@ namespace GymManagementPL
                 dbContext.Database.Migrate();
 
             GymDbContextSeeding.SeedData(dbContext);
+
+            var roleManager = scope.ServiceProvider.GetRequiredService<RoleManager<IdentityRole>>(); // must add to container (register )
+            var userManager = scope.ServiceProvider.GetRequiredService<UserManager<ApplicationUser>>();
+            IdentityDbContextSeeding.SeedData(roleManager, userManager);
 
 
             #endregion
@@ -72,6 +105,7 @@ namespace GymManagementPL
             app.UseHttpsRedirection();
             app.UseRouting();
 
+            app.UseAuthentication();
             app.UseAuthorization();
 
             app.MapStaticAssets();
@@ -84,7 +118,7 @@ namespace GymManagementPL
 
             app.MapControllerRoute(
                 name: "default", // if he didn't find any route it will go to default
-                pattern: "{controller=Home}/{action=Index}/{id?}") // can add constrain id:int?, name:maxLenght(10)? // if he was bigger than 10 it will not be a valid route
+                pattern: "{controller=Account}/{action=Login}/{id?}") // can add constrain id:int?, name:maxLenght(10)? // if he was bigger than 10 it will not be a valid route
                 .WithStaticAssets();
 
             app.Run();

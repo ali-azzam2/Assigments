@@ -11,3 +11,16 @@ E:\DotnetProjecs\GymSystemMVC\GymManagmentSystemSolution\GymManagementDAL\obj\De
 E:\DotnetProjecs\GymSystemMVC\GymManagmentSystemSolution\GymManagementDAL\obj\Debug\net9.0\GymManagementDAL.pdb
 E:\DotnetProjecs\GymSystemMVC\GymManagmentSystemSolution\GymManagementDAL\obj\Debug\net9.0\ref\GymManagementDAL.dll
 E:\DotnetProjecs\GymSystemMVC\GymManagmentSystemSolution\GymManagementDAL\obj\Debug\net9.0\GymManagementDAL.sourcelink.json
+E:\DotnetProjects\GymSystemMVC\GymManagmentSystemSolution\GymManagementDAL\bin\Debug\net9.0\GymManagementDAL.deps.json
+E:\DotnetProjects\GymSystemMVC\GymManagmentSystemSolution\GymManagementDAL\bin\Debug\net9.0\GymManagementDAL.dll
+E:\DotnetProjects\GymSystemMVC\GymManagmentSystemSolution\GymManagementDAL\bin\Debug\net9.0\GymManagementDAL.pdb
+E:\DotnetProjects\GymSystemMVC\GymManagmentSystemSolution\GymManagementDAL\obj\Debug\net9.0\GymManagementDAL.csproj.AssemblyReference.cache
+E:\DotnetProjects\GymSystemMVC\GymManagmentSystemSolution\GymManagementDAL\obj\Debug\net9.0\GymManagementDAL.GeneratedMSBuildEditorConfig.editorconfig
+E:\DotnetProjects\GymSystemMVC\GymManagmentSystemSolution\GymManagementDAL\obj\Debug\net9.0\GymManagementDAL.AssemblyInfoInputs.cache
+E:\DotnetProjects\GymSystemMVC\GymManagmentSystemSolution\GymManagementDAL\obj\Debug\net9.0\GymManagementDAL.AssemblyInfo.cs
+E:\DotnetProjects\GymSystemMVC\GymManagmentSystemSolution\GymManagementDAL\obj\Debug\net9.0\GymManagementDAL.csproj.CoreCompileInputs.cache
+E:\DotnetProjects\GymSystemMVC\GymManagmentSystemSolution\GymManagementDAL\obj\Debug\net9.0\GymManagementDAL.sourcelink.json
+E:\DotnetProjects\GymSystemMVC\GymManagmentSystemSolution\GymManagementDAL\obj\Debug\net9.0\GymManagementDAL.dll
+E:\DotnetProjects\GymSystemMVC\GymManagmentSystemSolution\GymManagementDAL\obj\Debug\net9.0\refint\GymManagementDAL.dll
+E:\DotnetProjects\GymSystemMVC\GymManagmentSystemSolution\GymManagementDAL\obj\Debug\net9.0\GymManagementDAL.pdb
+E:\DotnetProjects\GymSystemMVC\GymManagmentSystemSolution\GymManagementDAL\obj\Debug\net9.0\ref\GymManagementDAL.dll

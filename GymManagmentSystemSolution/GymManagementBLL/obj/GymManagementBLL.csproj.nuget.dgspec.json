@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "E:\\DotnetProjecs\\GymSystemMVC\\GymManagmentSystemSolution\\GymManagementBLL\\GymManagementBLL.csproj": {}
+    "E:\\DotnetProjects\\GymSystemMVC\\GymManagmentSystemSolution\\GymManagementBLL\\GymManagementBLL.csproj": {}
   },
   "projects": {
-    "E:\\DotnetProjecs\\GymSystemMVC\\GymManagmentSystemSolution\\GymManagementBLL\\GymManagementBLL.csproj": {
+    "E:\\DotnetProjects\\GymSystemMVC\\GymManagmentSystemSolution\\GymManagementBLL\\GymManagementBLL.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "E:\\DotnetProjecs\\GymSystemMVC\\GymManagmentSystemSolution\\GymManagementBLL\\GymManagementBLL.csproj",
+        "projectUniqueName": "E:\\DotnetProjects\\GymSystemMVC\\GymManagmentSystemSolution\\GymManagementBLL\\GymManagementBLL.csproj",
         "projectName": "GymManagementBLL",
-        "projectPath": "E:\\DotnetProjecs\\GymSystemMVC\\GymManagmentSystemSolution\\GymManagementBLL\\GymManagementBLL.csproj",
+        "projectPath": "E:\\DotnetProjects\\GymSystemMVC\\GymManagmentSystemSolution\\GymManagementBLL\\GymManagementBLL.csproj",
         "packagesPath": "C:\\Users\\Acer\\.nuget\\packages\\",
-        "outputPath": "E:\\DotnetProjecs\\GymSystemMVC\\GymManagmentSystemSolution\\GymManagementBLL\\obj\\",
+        "outputPath": "E:\\DotnetProjects\\GymSystemMVC\\GymManagmentSystemSolution\\GymManagementBLL\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -32,8 +32,8 @@
           "net9.0": {
             "targetAlias": "net9.0",
             "projectReferences": {
-              "E:\\DotnetProjecs\\GymSystemMVC\\GymManagmentSystemSolution\\GymManagementDAL\\GymManagementDAL.csproj": {
-                "projectPath": "E:\\DotnetProjecs\\GymSystemMVC\\GymManagmentSystemSolution\\GymManagementDAL\\GymManagementDAL.csproj"
+              "E:\\DotnetProjects\\GymSystemMVC\\GymManagmentSystemSolution\\GymManagementDAL\\GymManagementDAL.csproj": {
+                "projectPath": "E:\\DotnetProjects\\GymSystemMVC\\GymManagmentSystemSolution\\GymManagementDAL\\GymManagementDAL.csproj"
               }
             }
           }
@@ -57,6 +57,14 @@
             "AutoMapper": {
               "target": "Package",
               "version": "[15.1.0, )"
+            },
+            "Microsoft.AspNetCore.Hosting.Abstractions": {
+              "target": "Package",
+              "version": "[2.3.0, )"
+            },
+            "Microsoft.AspNetCore.Http.Abstractions": {
+              "target": "Package",
+              "version": "[2.3.0, )"
             }
           },
           "imports": [
@@ -79,14 +87,14 @@
         }
       }
     },
-    "E:\\DotnetProjecs\\GymSystemMVC\\GymManagmentSystemSolution\\GymManagementDAL\\GymManagementDAL.csproj": {
+    "E:\\DotnetProjects\\GymSystemMVC\\GymManagmentSystemSolution\\GymManagementDAL\\GymManagementDAL.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "E:\\DotnetProjecs\\GymSystemMVC\\GymManagmentSystemSolution\\GymManagementDAL\\GymManagementDAL.csproj",
+        "projectUniqueName": "E:\\DotnetProjects\\GymSystemMVC\\GymManagmentSystemSolution\\GymManagementDAL\\GymManagementDAL.csproj",
         "projectName": "GymManagementDAL",
-        "projectPath": "E:\\DotnetProjecs\\GymSystemMVC\\GymManagmentSystemSolution\\GymManagementDAL\\GymManagementDAL.csproj",
+        "projectPath": "E:\\DotnetProjects\\GymSystemMVC\\GymManagmentSystemSolution\\GymManagementDAL\\GymManagementDAL.csproj",
         "packagesPath": "C:\\Users\\Acer\\.nuget\\packages\\",
-        "outputPath": "E:\\DotnetProjecs\\GymSystemMVC\\GymManagmentSystemSolution\\GymManagementDAL\\obj\\",
+        "outputPath": "E:\\DotnetProjects\\GymSystemMVC\\GymManagmentSystemSolution\\GymManagementDAL\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -125,6 +133,10 @@
         "net9.0": {
           "targetAlias": "net9.0",
           "dependencies": {
+            "Microsoft.AspNetCore.Identity.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[9.0.11, )"
+            },
             "Microsoft.EntityFrameworkCore.SqlServer": {
               "target": "Package",
               "version": "[9.0.9, )"
