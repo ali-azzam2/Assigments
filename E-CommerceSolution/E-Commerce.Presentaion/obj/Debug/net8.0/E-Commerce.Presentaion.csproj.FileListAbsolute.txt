@@ -1,0 +1,17 @@
+E:\DotnetProjects\E-CommerceAPI\E-CommerceSolution\E-Commerce.Presentaion\bin\Debug\net8.0\E-Commerce.Presentaion.deps.json
+E:\DotnetProjects\E-CommerceAPI\E-CommerceSolution\E-Commerce.Presentaion\bin\Debug\net8.0\E-Commerce.Presentaion.dll
+E:\DotnetProjects\E-CommerceAPI\E-CommerceSolution\E-Commerce.Presentaion\bin\Debug\net8.0\E-Commerce.Presentaion.pdb
+E:\DotnetProjects\E-CommerceAPI\E-CommerceSolution\E-Commerce.Presentaion\bin\Debug\net8.0\E-Commerce.Services_Abstraction.dll
+E:\DotnetProjects\E-CommerceAPI\E-CommerceSolution\E-Commerce.Presentaion\bin\Debug\net8.0\E-Commerce.Shared.dll
+E:\DotnetProjects\E-CommerceAPI\E-CommerceSolution\E-Commerce.Presentaion\bin\Debug\net8.0\E-Commerce.Services_Abstraction.pdb
+E:\DotnetProjects\E-CommerceAPI\E-CommerceSolution\E-Commerce.Presentaion\bin\Debug\net8.0\E-Commerce.Shared.pdb
+E:\DotnetProjects\E-CommerceAPI\E-CommerceSolution\E-Commerce.Presentaion\obj\Debug\net8.0\E-Commerce.Presentaion.csproj.AssemblyReference.cache
+E:\DotnetProjects\E-CommerceAPI\E-CommerceSolution\E-Commerce.Presentaion\obj\Debug\net8.0\E-Commerce.Presentaion.GeneratedMSBuildEditorConfig.editorconfig
+E:\DotnetProjects\E-CommerceAPI\E-CommerceSolution\E-Commerce.Presentaion\obj\Debug\net8.0\E-Commerce.Presentaion.AssemblyInfoInputs.cache
+E:\DotnetProjects\E-CommerceAPI\E-CommerceSolution\E-Commerce.Presentaion\obj\Debug\net8.0\E-Commerce.Presentaion.AssemblyInfo.cs
+E:\DotnetProjects\E-CommerceAPI\E-CommerceSolution\E-Commerce.Presentaion\obj\Debug\net8.0\E-Commerce.Presentaion.csproj.CoreCompileInputs.cache
+E:\DotnetProjects\E-CommerceAPI\E-CommerceSolution\E-Commerce.Presentaion\obj\Debug\net8.0\E-Commer.DDDD7D52.Up2Date
+E:\DotnetProjects\E-CommerceAPI\E-CommerceSolution\E-Commerce.Presentaion\obj\Debug\net8.0\E-Commerce.Presentaion.dll
+E:\DotnetProjects\E-CommerceAPI\E-CommerceSolution\E-Commerce.Presentaion\obj\Debug\net8.0\refint\E-Commerce.Presentaion.dll
+E:\DotnetProjects\E-CommerceAPI\E-CommerceSolution\E-Commerce.Presentaion\obj\Debug\net8.0\E-Commerce.Presentaion.pdb
+E:\DotnetProjects\E-CommerceAPI\E-CommerceSolution\E-Commerce.Presentaion\obj\Debug\net8.0\ref\E-Commerce.Presentaion.dll

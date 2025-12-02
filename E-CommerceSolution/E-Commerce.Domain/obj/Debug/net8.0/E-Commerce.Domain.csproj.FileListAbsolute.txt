@@ -1,0 +1,11 @@
+E:\DotnetProjects\E-CommerceAPI\E-CommerceSolution\E-Commerce.Domain\bin\Debug\net8.0\E-Commerce.Domain.deps.json
+E:\DotnetProjects\E-CommerceAPI\E-CommerceSolution\E-Commerce.Domain\bin\Debug\net8.0\E-Commerce.Domain.dll
+E:\DotnetProjects\E-CommerceAPI\E-CommerceSolution\E-Commerce.Domain\bin\Debug\net8.0\E-Commerce.Domain.pdb
+E:\DotnetProjects\E-CommerceAPI\E-CommerceSolution\E-Commerce.Domain\obj\Debug\net8.0\E-Commerce.Domain.GeneratedMSBuildEditorConfig.editorconfig
+E:\DotnetProjects\E-CommerceAPI\E-CommerceSolution\E-Commerce.Domain\obj\Debug\net8.0\E-Commerce.Domain.AssemblyInfoInputs.cache
+E:\DotnetProjects\E-CommerceAPI\E-CommerceSolution\E-Commerce.Domain\obj\Debug\net8.0\E-Commerce.Domain.AssemblyInfo.cs
+E:\DotnetProjects\E-CommerceAPI\E-CommerceSolution\E-Commerce.Domain\obj\Debug\net8.0\E-Commerce.Domain.csproj.CoreCompileInputs.cache
+E:\DotnetProjects\E-CommerceAPI\E-CommerceSolution\E-Commerce.Domain\obj\Debug\net8.0\E-Commerce.Domain.dll
+E:\DotnetProjects\E-CommerceAPI\E-CommerceSolution\E-Commerce.Domain\obj\Debug\net8.0\refint\E-Commerce.Domain.dll
+E:\DotnetProjects\E-CommerceAPI\E-CommerceSolution\E-Commerce.Domain\obj\Debug\net8.0\E-Commerce.Domain.pdb
+E:\DotnetProjects\E-CommerceAPI\E-CommerceSolution\E-Commerce.Domain\obj\Debug\net8.0\ref\E-Commerce.Domain.dll
