@@ -19,3 +19,4 @@ E:\DotnetProjects\E-CommerceAPI\E-CommerceSolution\E-Commerce.Persistence\obj\De
 E:\DotnetProjects\E-CommerceAPI\E-CommerceSolution\E-Commerce.Persistence\obj\Debug\net8.0\refint\E-Commerce.Persistence.dll
 E:\DotnetProjects\E-CommerceAPI\E-CommerceSolution\E-Commerce.Persistence\obj\Debug\net8.0\E-Commerce.Persistence.pdb
 E:\DotnetProjects\E-CommerceAPI\E-CommerceSolution\E-Commerce.Persistence\obj\Debug\net8.0\ref\E-Commerce.Persistence.dll
+E:\DotnetProjects\E-CommerceAPI\E-CommerceSolution\E-Commerce.Persistence\obj\Debug\net8.0\E-Commerce.Persistence.sourcelink.json

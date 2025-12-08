@@ -1,7 +1,9 @@
 ﻿using AutoMapper;
 using E_Commerce.Domain.Contracts;
 using E_Commerce.Domain.Entities.ProductModule;
+using E_Commerce.Services.Specifications;
 using E_Commerce.Services_Abstraction;
+using E_Commerce.Shared;
 using E_Commerce.Shared.DTOs.ProductDTOs;
 using System;
 using System.Collections.Generic;
@@ -27,10 +29,17 @@ namespace E_Commerce.Services
             return _mapper.Map<IEnumerable<BrandDTO>>(Brands);  
         }
 
-        public async Task<IEnumerable<ProductDTO>> GetAllProductsAsync()
+        public async Task<PaginatedResult<ProductDTO>> GetAllProductsAsync(ProductQueryParams queryParams)
         {
-            var Products = await _unitOfWork.GetRepository<Product, int>().GetAllAsync();
-            return _mapper.Map<IEnumerable<ProductDTO>>(Products);
+            // Need specifations that include brand and type
+            // and filter with brandId or typeId if needed
+            var spec = new ProductWithTypeAndBrandSpecifications(queryParams);
+            var Products = await _unitOfWork.GetRepository<Product, int>().GetAllAsync(spec);
+            var Data = _mapper.Map<IEnumerable<ProductDTO>>(Products);
+            int count = Data.Count();
+            var countSpec = new ProductCountSpecifications(queryParams);
+            int totalCount = await _unitOfWork.GetRepository<Product, int>().CountAsync(countSpec);
+            return new PaginatedResult<ProductDTO>(queryParams.PageIndex, count,totalCount, Data);
         }
 
         public async Task<IEnumerable<TypeDTO>> GetAllTypesAsync()
@@ -41,7 +50,8 @@ namespace E_Commerce.Services
 
         public async Task<ProductDTO> GetProductByIdAsync(int id)
         {
-            var product = await _unitOfWork.GetRepository<Product, int>().GetByIdAsync(id);
+            var spec = new ProductWithTypeAndBrandSpecifications(id);
+            var product = await _unitOfWork.GetRepository<Product, int>().GetByIdAsync(spec);
             return _mapper.Map<ProductDTO>(product);
         }
     }

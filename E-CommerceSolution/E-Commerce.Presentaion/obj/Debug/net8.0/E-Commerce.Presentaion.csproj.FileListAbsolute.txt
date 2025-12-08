@@ -15,3 +15,4 @@ E:\DotnetProjects\E-CommerceAPI\E-CommerceSolution\E-Commerce.Presentaion\obj\De
 E:\DotnetProjects\E-CommerceAPI\E-CommerceSolution\E-Commerce.Presentaion\obj\Debug\net8.0\refint\E-Commerce.Presentaion.dll
 E:\DotnetProjects\E-CommerceAPI\E-CommerceSolution\E-Commerce.Presentaion\obj\Debug\net8.0\E-Commerce.Presentaion.pdb
 E:\DotnetProjects\E-CommerceAPI\E-CommerceSolution\E-Commerce.Presentaion\obj\Debug\net8.0\ref\E-Commerce.Presentaion.dll
+E:\DotnetProjects\E-CommerceAPI\E-CommerceSolution\E-Commerce.Presentaion\obj\Debug\net8.0\E-Commerce.Presentaion.sourcelink.json

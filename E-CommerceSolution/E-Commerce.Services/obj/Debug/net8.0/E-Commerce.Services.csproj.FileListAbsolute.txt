@@ -17,3 +17,4 @@ E:\DotnetProjects\E-CommerceAPI\E-CommerceSolution\E-Commerce.Services\obj\Debug
 E:\DotnetProjects\E-CommerceAPI\E-CommerceSolution\E-Commerce.Services\obj\Debug\net8.0\refint\E-Commerce.Services.dll
 E:\DotnetProjects\E-CommerceAPI\E-CommerceSolution\E-Commerce.Services\obj\Debug\net8.0\E-Commerce.Services.pdb
 E:\DotnetProjects\E-CommerceAPI\E-CommerceSolution\E-Commerce.Services\obj\Debug\net8.0\ref\E-Commerce.Services.dll
+E:\DotnetProjects\E-CommerceAPI\E-CommerceSolution\E-Commerce.Services\obj\Debug\net8.0\E-Commerce.Services.sourcelink.json

@@ -13,3 +13,4 @@ E:\DotnetProjects\E-CommerceAPI\E-CommerceSolution\E-Commerce.Services_Abstracti
 E:\DotnetProjects\E-CommerceAPI\E-CommerceSolution\E-Commerce.Services_Abstraction\obj\Debug\net8.0\refint\E-Commerce.Services_Abstraction.dll
 E:\DotnetProjects\E-CommerceAPI\E-CommerceSolution\E-Commerce.Services_Abstraction\obj\Debug\net8.0\E-Commerce.Services_Abstraction.pdb
 E:\DotnetProjects\E-CommerceAPI\E-CommerceSolution\E-Commerce.Services_Abstraction\obj\Debug\net8.0\ref\E-Commerce.Services_Abstraction.dll
+E:\DotnetProjects\E-CommerceAPI\E-CommerceSolution\E-Commerce.Services_Abstraction\obj\Debug\net8.0\E-Commerce.Services_Abstraction.sourcelink.json
